@@ -59,16 +59,16 @@ New = IP does not exist in honeypot dataset when event logged. Quantity of uniqu
 Predicted = IP does not exist in honeypot dataset when event logged, but the IP logged is related to an existing CIDR /24 that has a high IP count in the dataset.
 
 HONEYPOT STATS, UNIQUE IP COUNT
-Bad actor IP count all: 308594
-Bad actor IP count last 90 days: 97233 (use blocklist_honeypot_ip4_aged_less_than_90days.txt)
+Bad actor IP count all: 308610
+Bad actor IP count last 90 days: 96300 (use blocklist_honeypot_ip4_aged_less_than_90days.txt)
 
 HONEYPOT STATS, LAST 24 HOURS
 Repeating Honeypot IP: 0
 New IP: 0 (IP count related to a predictive blocklist /24 CIDR: 0)
 
 HONEYPOT STATS, LAST 14 DAYS
-Repeating Honeypot IP: 546
-New IP: 276 (IP count related to a predictive blocklist /24 CIDR: 29)
+Repeating Honeypot IP: 426
+New IP: 204 (IP count related to a predictive blocklist /24 CIDR: 24)
 
 HONEYPOT STATS, % NEW AND REPEATING IP OVER TIME
 This is a measurement of what activity level is found across the dataset over time as the honeypot dataset grows.
@@ -143,13 +143,13 @@ REPEATING IPs
 
 ALL DATASET IPs  
 ------------------------------------------------
-  45.152%  isp
-  44.185%  hosting
+  45.150%  isp
+  44.187%  hosting
   10.812%  business
    1.088%  business_subcat_net_or_isp
    0.686%  education_research
    0.681%  government_admin
-   0.518%  government_admin_subcat_mil
+   0.517%  government_admin_subcat_mil
    0.328%  education_research_subcat_institute
    0.231%  education_research_subcat_university
    0.064%  business_subcat_fin
@@ -201,7 +201,7 @@ Last 14 days 0
 LIST RATED: EXTREMELY AGGRESSIVE
 Preventitive qty of new bad actor IPs matching this predictive IP abuse list:
 Last 24 hrs 0
-Last 14 days 29
+Last 14 days 24
 
 
 HOSTED VPS IP COUNT, WHITELIST YOUR OWN VPS SERVICE IF ONE USED
@@ -236,34 +236,34 @@ Many of these lists are sandwiched with the IP ingredients from other lists to t
 The re-use of IP information across various blocklists is not providing good protection, the amount of energy spend on reporting and tracking for existing lists
 appears to exceeds the energy used to collect new bad actor IP information based on honeypot dataset results.
 
-HONEYPOT COUNT LAST 90 DAYS UNIQUE IPs: 97233
-Honeypot has 6334 IPs that overlap in Firehol 1 blocklist 39714079 IPs. - https://iplists.firehol.org/?ipset=firehol_level1
-Honeypot has 6709 IPs that overlap in Firehol 2 blocklist 36953 IPs. - https://iplists.firehol.org/?ipset=firehol_level2
-Honeypot has 12127 IPs that overlap in Firehol 3 blocklist 33947 IPs. - https://iplists.firehol.org/?ipset=firehol_level3
-Honeypot has 18051 IPs that overlap in Firehol 4 blocklist 9281031 IPs. - https://iplists.firehol.org/?ipset=firehol_level4
-Honeypot has 7014 IPs that overlap in CinesArmy Badguys blocklist 15000 IPs. - https://cinsarmy.com/collective-intelligence-network-security
-Honeypot has 1303 IPs that overlap in Blocklist.de all blocklist 26692 IPs. - https://www.blocklist.de/en/index.html
+HONEYPOT COUNT LAST 90 DAYS UNIQUE IPs: 96300
+Honeypot has 6336 IPs that overlap in Firehol 1 blocklist 39714079 IPs. - https://iplists.firehol.org/?ipset=firehol_level1
+Honeypot has 6713 IPs that overlap in Firehol 2 blocklist 36953 IPs. - https://iplists.firehol.org/?ipset=firehol_level2
+Honeypot has 12102 IPs that overlap in Firehol 3 blocklist 33947 IPs. - https://iplists.firehol.org/?ipset=firehol_level3
+Honeypot has 17989 IPs that overlap in Firehol 4 blocklist 9281031 IPs. - https://iplists.firehol.org/?ipset=firehol_level4
+Honeypot has 6990 IPs that overlap in CinesArmy Badguys blocklist 15000 IPs. - https://cinsarmy.com/collective-intelligence-network-security
+Honeypot has 1310 IPs that overlap in Blocklist.de all blocklist 26692 IPs. - https://www.blocklist.de/en/index.html
 Honeypot has 18 IPs that overlap in emergingthreats.net blocklist 431 IPs.
-Honeypot has 53183 IPs that overlap in Bitwire inbound blocklist with 23467567 IPs. - https://bitwire.it/blocklist-stats
-Honeypot has 10148 IPs that overlap in Bitwire outbound blocklist with 127659 IPs. - https://bitwire.it/blocklist-stats
+Honeypot has 52780 IPs that overlap in Bitwire inbound blocklist with 23467567 IPs. - https://bitwire.it/blocklist-stats
+Honeypot has 10111 IPs that overlap in Bitwire outbound blocklist with 127659 IPs. - https://bitwire.it/blocklist-stats
 Honeypot has 2 IPs that overlap in Alienvault Reputation blocklist 609 IPs. - http://reputation.alienvault.com/reputation.data
 Honeypot has 0 IPs that overlap in Botvrij blocklist 4 IPs. - http://www.botvrij.eu/data/ioclist.ip-dst.raw
-Honeypot has 377 IPs that overlap in Threatfox blocklist 30889 IPs. - https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/refs/heads/main/ips.txt
+Honeypot has 376 IPs that overlap in Threatfox blocklist 30889 IPs. - https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/refs/heads/main/ips.txt
 Honeypot has 2763 IPs that overlap in Dshield blocklist 5080 IPs. - https://www.dshield.org/block.txt
-Honeypot has 3900 IPs that overlap in Spamhaus Drop blocklist 15104992 IPs. - https://www.spamhaus.org/drop/drop.txt
+Honeypot has 3902 IPs that overlap in Spamhaus Drop blocklist 15104992 IPs. - https://www.spamhaus.org/drop/drop.txt
 Honeypot has 0 IPs that overlap in AbuseIPDB 7Day blocklist 116856 IPs.
 Honeypot has 0 IPs that overlap in AbuseIPDB 30Day blocklist 169519 IPs.
 Honeypot has 0 IPs that overlap in AbuseIPDB 90Day blocklist 292958 IPs.
 Honeypot has 157 IPs that overlap in IdleAdmin Tor Exit blocklist 1272 IPs.
-Honeypot has 7855 IPs that overlap in Opendbl ipsum blocklist 16927 IPs.
+Honeypot has 7838 IPs that overlap in Opendbl ipsum blocklist 16927 IPs.
 Honeypot has 1 IPs that overlap in Greynoise blocklist 16 IPs.
-Honeypot has 38623 IPs that overlap in Romainmarcoux 300k aa blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
-Honeypot has 9169 IPs that overlap in Romainmarcoux 300k ab blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
-Honeypot has 5566 IPs that overlap in Romainmarcoux 300k ac blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
-Honeypot has 4991 IPs that overlap in Romainmarcoux 300k ad blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
-Honeypot has 5126 IPs that overlap in Romainmarcoux 40k outbound blocklist 40000 IPs. - https://github.com/romainmarcoux/malicious-ip
-Honeypot has 9423 IPs that overlap in Romainmarcoux aa outbound blocklist 110337 IPs. - https://github.com/romainmarcoux/malicious-ip
+Honeypot has 38464 IPs that overlap in Romainmarcoux 300k aa blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
+Honeypot has 9015 IPs that overlap in Romainmarcoux 300k ab blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
+Honeypot has 5460 IPs that overlap in Romainmarcoux 300k ac blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
+Honeypot has 4892 IPs that overlap in Romainmarcoux 300k ad blocklist 300000 IPs. - https://github.com/romainmarcoux/malicious-ip
+Honeypot has 5113 IPs that overlap in Romainmarcoux 40k outbound blocklist 40000 IPs. - https://github.com/romainmarcoux/malicious-ip
+Honeypot has 9398 IPs that overlap in Romainmarcoux aa outbound blocklist 110337 IPs. - https://github.com/romainmarcoux/malicious-ip
 Honeypot has 0 IPs that overlap in Romainmarcoux ab outbound blocklist 2 IPs. - https://github.com/romainmarcoux/malicious-ip
 
 
-Created on: 20261203122032
+Created on: 20261203234532
