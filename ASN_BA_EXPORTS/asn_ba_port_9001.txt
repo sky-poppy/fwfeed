@@ -2,7 +2,6 @@
 3.131.24.55      #AS16509   3.131.0.0/16       US   AMAZON-02 - Amazon.com, Inc., US
 4.227.161.71     #AS8075    4.224.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 5.255.127.230    #AS60404   5.255.127.0/24     NL   Liteserver - The Infrastructure Group B.V., NL
-16.192.169.93    #AS16509   16.192.128.0/17    US   AMAZON-02 - Amazon.com, Inc., US
 18.119.209.50    #AS16509   18.116.0.0/14      US   AMAZON-02 - Amazon.com, Inc., US
 18.190.15.50     #AS16509   18.190.0.0/16      US   AMAZON-02 - Amazon.com, Inc., US
 18.217.208.51    #AS16509   18.216.0.0/14      US   AMAZON-02 - Amazon.com, Inc., US
@@ -36,6 +35,7 @@
 35.210.47.169    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.53.157    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.75.20     #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
+35.210.75.155    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.86.84     #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.89.32     #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.99.13     #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
@@ -85,6 +85,7 @@
 65.49.1.108      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.149      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.168      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
+65.49.1.191      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.20.77      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.20.107     #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 66.93.83.8       #AS48529   66.93.83.0/24      US   quantumbeam - Quantumbeam Communications Limited, GB
@@ -94,11 +95,11 @@
 69.5.169.213     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 71.6.199.23      #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 74.235.188.17    #AS8075    74.234.0.0/15      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-74.249.195.114   #AS8075    74.248.0.0/15      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 77.67.26.107     #AS25369   77.67.26.0/24      US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 77.91.71.11      #AS211486  77.91.71.0/24      GE   AAA-AS - Alferov Aleksey Aleksandrovich, RU
 77.91.71.27      #AS211486  77.91.71.0/24      RU   AAA-AS - Alferov Aleksey Aleksandrovich, RU
 80.82.77.33      #AS202425  80.82.77.0/24      NL   INT-NETWORK - IP Volume inc, SC
+85.11.167.51     #AS197170  85.11.167.0/24     BG   TECHTIES-AS - TechTies Inc., SC
 85.155.15.221    #AS199457  85.155.15.0/24     DE   SolidCore - SolidCore Hosting LTD, VG
 85.217.140.0     #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.140.12    #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
@@ -122,6 +123,7 @@
 137.184.63.112   #AS14061   137.184.48.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 142.93.57.91     #AS14061   142.93.48.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 143.110.190.37   #AS14061   143.110.176.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
+146.88.240.130   #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 146.88.240.142   #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 146.88.240.144   #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 146.88.240.145   #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
@@ -150,7 +152,6 @@
 157.245.243.223  #AS14061   157.245.240.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 161.97.68.201    #AS51167   161.97.68.0/23     DE   CONTABO - Contabo GmbH, DE
 164.68.101.52    #AS51167   164.68.100.0/23    DE   CONTABO - Contabo GmbH, DE
-165.22.5.248     #AS14061   165.22.0.0/20      US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 167.99.85.37     #AS14061   167.99.80.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 172.174.242.122  #AS8075    172.160.0.0/11     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 172.236.112.131  #AS63949   172.236.96.0/19    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
@@ -162,6 +163,7 @@
 184.105.139.103  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
 184.105.247.211  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
 184.105.247.230  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
+184.105.247.243  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
 185.93.89.79     #AS213790  185.93.89.0/24     IR   LimitedNetwork-AS - Limited Network LTD, GB
 185.136.15.90    #AS210328  185.136.15.0/24    KZ   ALMAZ - AO ALMAZ, RU
 185.180.141.14   #AS21859   185.180.141.0/24   PT   ZEN-ECN - Zenlayer Inc, US
@@ -184,7 +186,6 @@
 199.165.159.34   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.47   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.62   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
-199.165.159.77   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.93   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.100  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.129  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
