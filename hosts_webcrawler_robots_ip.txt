@@ -623,7 +623,7 @@
 81.242.211.130   #AS5432     81.242.0.0/16        BE  PROXIMUS-ISP-AS - Proximus NV, BE                       BrowserAgent
 149.200.82.188   #AS5483     149.200.0.0/17       HU  MAGYAR-TELEKOM-MAIN-AS - Magyar Telekom Plc., HU        Unknown
 5.71.80.81       #AS5607     5.64.0.0/13          GB  BSKYB-BROADBAND-AS - Sky UK Limited, GB                 BrowserAgent
-50.50.121.144    #AS5650     50.50.0.0/16         US  FRONTIER-FRTR - Frontier Communications of America, Inc., US BrowserAgent
+50.50.121.144    #AS5650     50.50.0.0/16         US  FRONTIER-FRTR - Verizon Business, US                    BrowserAgent
 173.177.178.176  #AS5769     173.177.128.0/18     CA  VIDEOTRON - Videotron Ltee, CA                          BrowserAgent
 64.112.57.185    #AS6079     64.112.56.0/22       US  RCN-AS - RCN, US                                        Unknown
 130.43.189.232   #AS6079     130.43.189.0/24      GB  RCN-AS - RCN, US                                        BrowserAgent
@@ -1130,11 +1130,11 @@
 117.216.98.236   #AS9829     117.216.96.0/20      IN  BSNL-NIB - National Internet Backbone, IN               BrowserAgent
 183.171.97.222   #AS10030    183.171.0.0/16       MY  CELCOMNET-AP - Celcom Axiata Berhad, MY                 BrowserAgent
 23.92.146.82     #AS10753    23.92.144.0/22       CA  LUMEN-LEGACY-L3-CUSTOMER-SHARED-USE - Level 3 Parent, LLC, US BrowserAgent
-201.14.250.6     #AS11798    201.14.250.0/24      US  ACEDATACENTERS-AS-1 - Ace Data Centers, Inc., US        BrowserAgent
-201.14.250.80    #AS11798    201.14.250.0/24      US  ACEDATACENTERS-AS-1 - Ace Data Centers, Inc., US        BrowserAgent
-201.14.250.105   #AS11798    201.14.250.0/24      US  ACEDATACENTERS-AS-1 - Ace Data Centers, Inc., US        BrowserAgent
-201.14.250.165   #AS11798    201.14.250.0/24      US  ACEDATACENTERS-AS-1 - Ace Data Centers, Inc., US        BrowserAgent
-201.14.250.211   #AS11798    201.14.250.0/24      US  ACEDATACENTERS-AS-1 - Ace Data Centers, Inc., US        BrowserAgent
+201.14.250.6     #AS11798    201.14.250.0/24      US  ACEDATACENTERS-DCH - Ace Data Centers, Inc., US         BrowserAgent
+201.14.250.80    #AS11798    201.14.250.0/24      US  ACEDATACENTERS-DCH - Ace Data Centers, Inc., US         BrowserAgent
+201.14.250.105   #AS11798    201.14.250.0/24      US  ACEDATACENTERS-DCH - Ace Data Centers, Inc., US         BrowserAgent
+201.14.250.165   #AS11798    201.14.250.0/24      US  ACEDATACENTERS-DCH - Ace Data Centers, Inc., US         BrowserAgent
+201.14.250.211   #AS11798    201.14.250.0/24      US  ACEDATACENTERS-DCH - Ace Data Centers, Inc., US         BrowserAgent
 196.41.10.51     #AS11845    196.41.0.0/19        ZA  Vox Telecom Ltd - Vox Telecom Ltd, ZA                   Unknown
 82.226.156.221   #AS12322    82.226.128.0/19      FR  PROXAD - Free SAS, FR                                   BrowserAgent
 88.182.196.216   #AS12322    88.182.192.0/19      FR  PROXAD - Free SAS, FR                                   BrowserAgent
@@ -2753,7 +2753,7 @@
 190.162.49.100   #AS22047    190.162.48.0/21      CL  AS22047 - VTR BANDA ANCHA S.A., CL                      BrowserAgent
 65.110.40.43     #AS22295    65.110.40.0/24       US  ADVIN - Advin Services LLC, US                          OAI-SearchBot
 185.147.159.244  #AS22295    185.147.159.0/24     US  ADVIN - Advin Services LLC, US                          MJ12bot
-95.135.204.63    #AS22773    95.135.204.0/22      UA  ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US BrowserAgent
+95.135.204.63    #AS22773    95.135.204.0/22      UA  ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US BrowserAgent
 216.244.66.194   #AS23033    216.244.64.0/19      US  WOW - Wowrack.com, US                                   Unknown
 216.244.66.246   #AS23033    216.244.64.0/19      US  WOW - Wowrack.com, US                                   DotBot
 181.124.196.30   #AS23201    181.124.0.0/14       PY  AS23201 - Telecel S.A., PY                              BrowserAgent
@@ -2887,407 +2887,408 @@
 129.121.109.249  #AS31898    129.121.108.0/22     US  ORACLE-BMC-31898 - Oracle Corporation, US               BrowserAgent
 129.146.50.25    #AS31898    129.146.48.0/21      US  ORACLE-BMC-31898 - Oracle Corporation, US               BrowserAgent
 161.153.113.113  #AS31898    161.153.0.0/17       US  ORACLE-BMC-31898 - Oracle Corporation, US               BrowserAgent
-69.63.184.1      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.2      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.3      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.5      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.7      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.8      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.9      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.10     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.13     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.14     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.15     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.18     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.19     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.20     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.21     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.22     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.23     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.24     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.25     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.26     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.27     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.29     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.30     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.31     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.32     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.33     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.184.34     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.35     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.38     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.39     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.40     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.41     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.42     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.43     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.44     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.46     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.113    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.114    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.115    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.184.116    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.2      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.3      #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.17     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.28     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.39     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.63.189.40     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.44     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.49     #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.113    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.114    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.63.189.115    #AS32934    69.63.184.0/21       US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.2     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.3     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.4     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.5     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.6     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.7     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.8     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.9     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.10    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.12    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.14    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.15    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.16    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.20    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.23    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.27    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.28    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.34    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.36    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.38    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.39    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.40    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.41    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.42    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.43    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.44    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.46    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.47    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.48    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.49    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.50    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.51    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.112   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.113   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.230.114   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.230.116   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.231.1     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.2     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.3     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.4     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.231.5     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.6     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.7     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.8     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.9     #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.10    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.14    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.15    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.18    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.19    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.20    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.21    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.22    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.231.23    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.24    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.25    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.231.26    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.27    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.28    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.29    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.34    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.35    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.37    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.40    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.43    #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.113   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.114   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.231.115   #AS32934    69.171.224.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.1     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.249.2     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.3     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.4     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           Unknown
-69.171.249.6     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.7     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.8     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.9     #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.10    #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.11    #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.14    #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.15    #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-69.171.249.112   #AS32934    69.171.240.0/20      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.69.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.8     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.14    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.69.17    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.19    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.21    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.22    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.23    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.26    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.27    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.29    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.30    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.31    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.33    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.36    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.113   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.69.114   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.69.116   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.2     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.6     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.8     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.10    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.15    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.17    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.21    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.24    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.27    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.30    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.31    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.32    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.33    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.34    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.36    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.37    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.38    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.40    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.41    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.43    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.44    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.45    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.47    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.49    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.50    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.52    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.54    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.55    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.56    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.57    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.58    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.60    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.61    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.62    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.65    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.70.67    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.69    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.79    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.70.83    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.0     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.2     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.9     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.10    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.11    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.12    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.15    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.17    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.19    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.22    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.23    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.24    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.25    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.26    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.27    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.29    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.30    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.31    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.32    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.33    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.34    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.36    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.37    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.38    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.41    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.42    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.43    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.44    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.47    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.48    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.49    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.50    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.51    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.52    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.53    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.54    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.55    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.56    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.57    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.59    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.62    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.82.64    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.65    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.66    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.69    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.75    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.76    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.84    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.94    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.109   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.112   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.82.114   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.83.2     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.83.11    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.12    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.83.14    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.19    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.23    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.25    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.29    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.112   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.113   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.83.114   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.87.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.6     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.8     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.9     #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.10    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.12    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.15    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.87.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.25    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.38    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.87.40    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.42    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.43    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.44    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.87.45    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.46    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.47    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.48    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.49    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.50    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.51    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.52    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.55    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.56    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.59    #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.113   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.87.115   #AS32934    173.252.64.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.0     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.1     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.2     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.3     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.4     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.5     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.7     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.8     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.9     #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.95.10    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.12    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.13    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.14    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.15    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.16    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.17    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.95.18    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.19    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.20    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.21    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.22    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.95.23    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.24    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.25    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.26    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.27    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.28    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.29    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.30    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.31    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.32    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.33    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.34    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.35    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.36    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.37    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.38    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.39    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.40    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.41    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.42    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.43    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.44    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.45    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.46    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.47    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.50    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.51    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.52    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.53    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.54    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.55    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.57    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.59    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.60    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.95.61    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.62    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.64    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.65    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.70    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.71    #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.95.113   #AS32934    173.252.88.0/21      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.2    #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.107.8    #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.12   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.107.23   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.25   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.107.26   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.27   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
-173.252.107.30   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.31   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.38   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.39   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.41   #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           facebookexternalhit
-173.252.107.116  #AS32934    173.252.96.0/19      US  FACEBOOK - Facebook, Inc., US                           Unknown
+69.63.184.1      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.2      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.3      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.5      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.7      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.8      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.9      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.10     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.13     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.14     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.15     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.18     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.19     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.20     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.21     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.22     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.23     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.24     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.25     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.26     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.27     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.29     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.30     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.31     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.32     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.33     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.184.34     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.35     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.38     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.39     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.40     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.41     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.42     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.43     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.44     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.46     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.113    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.114    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.115    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.184.116    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.2      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.3      #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.17     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.28     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.39     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.63.189.40     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.44     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.49     #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.113    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.114    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.63.189.115    #AS32934    69.63.184.0/21       US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.2     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.3     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.4     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.5     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.6     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.7     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.8     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.9     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.10    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.12    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.14    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.15    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.16    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.20    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.23    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.27    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.28    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.34    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.36    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.38    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.39    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.40    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.41    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.42    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.43    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.44    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.46    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.47    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.48    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.49    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.50    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.51    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.112   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.113   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.230.114   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.230.116   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.231.1     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.2     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.3     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.4     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.231.5     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.6     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.7     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.8     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.9     #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.10    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.14    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.15    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.18    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.19    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.20    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.21    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.22    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.231.23    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.24    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.25    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.231.26    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.27    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.28    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.29    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.34    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.35    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.37    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.40    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.43    #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.113   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.114   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.231.115   #AS32934    69.171.224.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.1     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.249.2     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.3     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.4     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+69.171.249.6     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.7     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.8     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.9     #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.10    #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.11    #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.14    #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.15    #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+69.171.249.112   #AS32934    69.171.240.0/20      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.69.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.8     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.14    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.69.17    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.19    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.21    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.22    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.23    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.26    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.27    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.29    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.30    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.31    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.33    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.36    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.113   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.69.114   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.69.116   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.2     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.6     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.8     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.10    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.15    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.17    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.21    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.24    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.27    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.30    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.31    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.32    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.33    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.34    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.36    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.37    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.38    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.40    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.41    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.43    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.44    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.45    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.47    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.49    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.50    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.52    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.54    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.55    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.56    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.57    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.58    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.60    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.61    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.62    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.65    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.70.67    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.69    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.79    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.70.83    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.0     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.2     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.9     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.10    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.11    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.12    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.15    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.17    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.19    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.22    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.23    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.24    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.25    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.26    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.27    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.29    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.30    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.31    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.32    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.33    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.34    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.36    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.37    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.38    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.41    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.42    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.43    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.44    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.47    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.48    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.49    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.50    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.51    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.52    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.53    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.54    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.55    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.56    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.57    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.59    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.62    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.82.64    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.65    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.66    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.69    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.75    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.76    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.84    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.94    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.109   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.112   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.82.114   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.83.2     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.4     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.83.11    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.12    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.83.14    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.19    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.23    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.25    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.28    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.29    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.112   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.113   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.83.114   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.1     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.87.3     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.5     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.6     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.7     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.8     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.9     #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.10    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.12    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.13    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.15    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.16    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.87.18    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.20    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.25    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.35    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.38    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.39    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.87.40    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.42    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.43    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.44    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.87.45    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.46    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.47    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.48    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.49    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.50    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.51    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.52    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.54    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.55    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.56    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.59    #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.113   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.87.115   #AS32934    173.252.64.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.0     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.1     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.2     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.3     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.4     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.5     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.7     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.8     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.9     #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.95.10    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.12    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.13    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.14    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.15    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.16    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.17    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.95.18    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.19    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.20    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.21    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.22    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.95.23    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.24    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.25    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.26    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.27    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.28    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.29    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.30    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.31    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.32    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.33    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.34    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.35    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.36    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.37    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.38    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.39    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.40    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.41    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.42    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.43    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.44    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.45    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.46    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.47    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.50    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.51    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.52    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.53    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.54    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.55    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.57    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.59    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.60    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.95.61    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.62    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.64    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.65    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.70    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.71    #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.95.113   #AS32934    173.252.88.0/21      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.2    #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.107.8    #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.12   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.107.23   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.25   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.107.26   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.27   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
+173.252.107.30   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.31   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.38   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.39   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.41   #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     facebookexternalhit
+173.252.107.116  #AS32934    173.252.96.0/19      US  FACEBOOK - Meta Platforms, Inc., US                     Unknown
 135.132.73.4     #AS33667    135.132.72.0/22      US  CMCS - Comcast Cable Communications, LLC, US            BrowserAgent
 41.90.144.3      #AS33771    41.90.144.0/24       KE  Safaricom Limited - Safaricom Limited, KE               BrowserAgent
 82.167.209.53    #AS35753    82.167.192.0/18      SA  ITC - Etihad Salam Telecom CJSC, SA                     BrowserAgent
@@ -3402,7 +3403,7 @@
 47.236.246.93    #AS45102    47.236.0.0/16        US  ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN  Unknown
 47.237.90.19     #AS45102    47.237.0.0/16        US  ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN  BrowserAgent
 202.179.159.95   #AS45117    202.179.159.0/24     IN  INPL-IN-AP - Ishan_s Network, IN                        Unknown
-203.211.74.10    #AS45177    203.211.64.0/18      NZ  DEVOLI-AS-AP - Devoli, NZ                               BrowserAgent
+203.211.74.10    #AS45177    203.211.74.0/24      NZ  DEVOLI-AS-AP - Devoli, NZ                               BrowserAgent
 106.76.236.19    #AS45271    106.76.236.0/24      IN  VIL-AS-AP - Vodafone Idea Ltd, IN                       BrowserAgent
 27.3.66.197      #AS45543    27.3.64.0/20         VN  SCTV-AS-VN - SaiGon Tourist cable Televition Company, VN Unknown
 106.197.107.1    #AS45609    106.197.96.0/20      IN  BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service, IN Unknown
@@ -3672,6 +3673,7 @@
 168.100.149.248  #AS140577   168.100.144.0/20     SG  AHREFS-AS-AP - Ahrefs Pte Ltd, SG                       AhrefsBot
 106.63.26.6      #AS141679   106.63.0.0/17        CN  CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN BrowserAgent
 106.63.26.7      #AS141679   106.63.0.0/17        CN  CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN BrowserAgent
+106.63.26.14     #AS141679   106.63.0.0/17        CN  CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN BrowserAgent
 106.63.26.15     #AS141679   106.63.0.0/17        CN  CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN BrowserAgent
 106.63.26.20     #AS141679   106.63.0.0/17        CN  CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN BrowserAgent
 106.63.26.21     #AS141679   106.63.0.0/17        CN  CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN BrowserAgent
@@ -4227,4 +4229,4 @@
 45.45.237.161    #AS400529   45.45.237.0/24       US  INFRALY-LLC - Infraly, LLC, US                          Unknown
 154.58.229.28    #AS400810   154.58.229.0/24      US  BREEZETECH - BreezeHost, US                             PerplexityBot
 
-# Created on: 20261210070714
+# Created on: 20261211025015

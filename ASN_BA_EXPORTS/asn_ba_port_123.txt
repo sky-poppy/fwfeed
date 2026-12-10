@@ -1,3 +1,4 @@
+1.170.236.164    #AS3462    1.170.0.0/16       TW   HINET - Data Communication Business Group, TW
 3.15.230.87      #AS16509   3.14.0.0/15        US   AMAZON-02 - Amazon.com, Inc., US
 3.131.24.55      #AS16509   3.131.0.0/16       US   AMAZON-02 - Amazon.com, Inc., US
 3.147.122.184    #AS16509   3.144.0.0/13       US   AMAZON-02 - Amazon.com, Inc., US
@@ -23,7 +24,6 @@
 20.169.84.222    #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.169.91.31     #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.169.91.44     #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.172.67.167    #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 31.14.254.26     #AS25369   31.14.254.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 31.14.254.60     #AS25369   31.14.254.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 31.14.254.119    #AS25369   31.14.254.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -44,8 +44,8 @@
 35.206.181.201   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.183.48    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.183.251   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
-35.206.186.214   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.210.1.5       #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
+35.210.3.28      #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.12.221    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.18.21     #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.18.235    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
@@ -71,11 +71,11 @@
 35.210.208.22    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.222.67    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.236.206   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
-35.210.238.60    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.252.214   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 40.67.165.94     #AS8075    40.67.0.0/16       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.67.170.228    #AS8075    40.67.0.0/16       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.76.227.197    #AS8075    40.76.0.0/14       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
+40.119.31.2      #AS8075    40.112.0.0/13      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.122.200   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.185.115   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 43.228.157.90    #AS205759  43.228.157.0/24    PK   GHOSTYNETWORKS - Ghosty Networks LLC, US
@@ -85,7 +85,6 @@
 45.198.224.251   #AS215925  45.198.224.0/24    SC   VPSVAULTHOST - VPSVAULT.HOST LTD, GB
 45.204.146.203   #AS219502  45.204.146.0/24    SC   STORMCLOUD-AS - Storm Industries LLC, US
 47.84.140.143    #AS45102   47.84.128.0/17     US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
-47.250.87.241    #AS45102   47.250.64.0/18     US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
 52.20.198.190    #AS14618   52.20.0.0/14       US   AMAZON-AES - Amazon.com, Inc., US
 52.73.169.169    #AS14618   52.72.0.0/15       US   AMAZON-AES - Amazon.com, Inc., US
 52.186.169.85    #AS8075    52.160.0.0/11      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -95,6 +94,7 @@
 64.89.163.147    #AS401626  64.89.163.0/24     US   NETIFACE-TORONTO - Netiface America, Inc., US
 64.205.72.156    #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 64.205.72.174    #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
+65.49.1.56       #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.134      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.137      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.139      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
@@ -137,11 +137,11 @@
 74.82.47.22      #AS6939    74.82.0.0/18       US   HURRICANE - Hurricane Electric LLC, US
 74.82.47.60      #AS6939    74.82.0.0/18       US   HURRICANE - Hurricane Electric LLC, US
 74.235.80.208    #AS8075    74.234.0.0/15      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-74.235.85.9      #AS8075    74.234.0.0/15      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 77.67.26.109     #AS25369   77.67.26.0/24      US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 78.128.114.174   #AS50360   78.128.114.0/24    BG   TAMATIYA-AS - Tamatiya EOOD, BG
 81.19.216.69     #AS25369   81.19.216.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 81.19.219.234    #AS25369   81.19.208.0/20     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
+85.217.140.5     #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.140.10    #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.140.50    #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
 86.38.187.54     #AS25369   86.38.187.0/24     LT   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -196,7 +196,6 @@
 134.33.65.12     #AS8075    134.33.0.0/16      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 134.33.97.154    #AS8075    134.33.0.0/16      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 134.209.76.224   #AS14061   134.209.64.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
-135.119.114.160  #AS8075    135.119.0.0/16     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 135.237.121.69   #AS8075    135.236.0.0/15     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 139.162.109.245  #AS63949   139.162.96.0/19    NL   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 139.162.125.72   #AS63949   139.162.96.0/19    NL   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
@@ -208,6 +207,7 @@
 146.88.241.50    #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 146.88.241.70    #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 146.88.241.96    #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
+146.88.241.100   #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 146.88.241.140   #AS20052   146.88.240.0/23    US   ARBOR - Arbor Networks, Inc., US
 147.185.132.213  #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 147.203.255.20   #AS11320   147.203.128.0/17   US   LIGHTEDGE-AS-02 - LightEdge Solutions, US
@@ -250,7 +250,6 @@
 176.65.149.188   #AS51396   176.65.149.0/24    DE   PFCLOUD - Pfcloud UG (haftungsbeschrankt), DE
 176.65.149.233   #AS51396   176.65.149.0/24    DE   PFCLOUD - Pfcloud UG (haftungsbeschrankt), DE
 182.233.0.165    #AS9416    182.233.0.0/18     TW   MULTIMEDIA-AS-AP - Hoshin Multimedia Center Inc., TW
-184.105.139.77   #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
 184.105.247.210  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
 184.105.247.214  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
 184.105.247.230  #AS6939    184.104.0.0/15     US   HURRICANE - Hurricane Electric LLC, US
@@ -258,7 +257,6 @@
 185.216.145.184  #AS25369   185.216.144.0/22   GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 185.223.235.12   #AS25369   185.223.235.0/24   GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 185.242.226.63   #AS202425  185.242.226.0/24   US   INT-NETWORK - IP Volume inc, SC
-185.242.226.85   #AS202425  185.242.226.0/24   US   INT-NETWORK - IP Volume inc, SC
 188.240.59.29    #AS25369   188.240.56.0/21    GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 189.13.223.46    #AS54801   189.13.223.0/24    US   ZILLION-NETWORK - Zillion Network Inc., US
 193.3.53.11      #AS211607  193.3.53.0/24      US   RECORDEDFUTURE - Securitytrails, LLC, US
@@ -291,6 +289,7 @@
 199.165.159.74   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.147  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.152  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
+199.165.159.160  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.190  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.221  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 205.210.31.87    #AS396982  205.210.31.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US

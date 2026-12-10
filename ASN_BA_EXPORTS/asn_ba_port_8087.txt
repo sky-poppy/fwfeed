@@ -1,5 +1,7 @@
 3.15.230.87      #AS16509   3.14.0.0/15        US   AMAZON-02 - Amazon.com, Inc., US
+3.82.227.206     #AS14618   3.80.0.0/12        US   AMAZON-AES - Amazon.com, Inc., US
 3.83.245.221     #AS14618   3.80.0.0/12        US   AMAZON-AES - Amazon.com, Inc., US
+3.88.219.225     #AS14618   3.80.0.0/12        US   AMAZON-AES - Amazon.com, Inc., US
 3.89.71.18       #AS14618   3.80.0.0/12        US   AMAZON-AES - Amazon.com, Inc., US
 3.94.103.124     #AS14618   3.80.0.0/12        US   AMAZON-AES - Amazon.com, Inc., US
 3.131.24.55      #AS16509   3.131.0.0/16       US   AMAZON-02 - Amazon.com, Inc., US
@@ -30,7 +32,6 @@
 20.169.85.58     #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.169.91.31     #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.221.74.121    #AS8075    20.192.0.0/10      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.221.74.134    #AS8075    20.192.0.0/10      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.221.74.208    #AS8075    20.192.0.0/10      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 32.200.154.174   #AS14618   32.200.0.0/14      US   AMAZON-AES - Amazon.com, Inc., US
 34.224.84.220    #AS14618   34.224.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
@@ -48,7 +49,6 @@
 40.124.172.20    #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.179.244   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.180.19    #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-40.124.186.171   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.186.190   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 44.202.145.34    #AS14618   44.192.0.0/11      US   AMAZON-AES - Amazon.com, Inc., US
 45.33.78.70      #AS63949   45.33.64.0/19      US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
@@ -58,11 +58,13 @@
 45.156.129.86    #AS211680  45.156.129.0/24    PT   AS-BITSIGHT - NSEC - Sistemas Informaticos, S.A., PT
 47.91.18.172     #AS45102   47.91.16.0/20      US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
 47.250.55.42     #AS45102   47.250.0.0/18      US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
+48.216.219.33    #AS8075    48.216.0.0/14      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 48.217.184.33    #AS8075    48.216.0.0/14      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 52.248.42.171    #AS8075    52.224.0.0/11      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 52.248.43.178    #AS8075    52.224.0.0/11      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 54.167.103.79    #AS14618   54.167.0.0/17      US   AMAZON-AES - Amazon.com, Inc., US
 54.167.110.220   #AS14618   54.167.0.0/17      US   AMAZON-AES - Amazon.com, Inc., US
+54.226.205.254   #AS14618   54.226.0.0/15      US   AMAZON-AES - Amazon.com, Inc., US
 54.227.47.119    #AS14618   54.226.0.0/15      US   AMAZON-AES - Amazon.com, Inc., US
 66.240.236.119   #AS10439   66.240.192.0/18    US   CARINET - CariNet, Inc., US
 67.205.162.83    #AS14061   67.205.160.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
@@ -73,9 +75,7 @@
 80.82.77.33      #AS202425  80.82.77.0/24      NL   INT-NETWORK - IP Volume inc, SC
 89.248.167.131   #AS202425  89.248.167.0/24    NL   INT-NETWORK - IP Volume inc, SC
 91.196.152.217   #AS213412  91.196.152.0/24    FR   ONYPHE - ONYPHE SAS, FR
-91.196.152.223   #AS213412  91.196.152.0/24    FR   ONYPHE - ONYPHE SAS, FR
 93.123.109.126   #AS48090   93.123.109.0/24    BG   DMZHOST - TECHOFF SRV LIMITED, GB
-94.102.49.193    #AS202425  94.102.49.0/24     NL   INT-NETWORK - IP Volume inc, SC
 98.88.23.90      #AS14618   98.88.0.0/13       US   AMAZON-AES - Amazon.com, Inc., US
 100.28.153.226   #AS14618   100.24.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
 100.50.17.159    #AS14618   100.48.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
@@ -103,6 +103,7 @@
 172.206.227.165  #AS8075    172.200.0.0/13     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 172.232.6.172    #AS63949   172.232.0.0/19     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 172.232.15.250   #AS63949   172.232.0.0/19     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
+172.234.199.68   #AS63949   172.234.192.0/19   US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 172.234.199.93   #AS63949   172.234.192.0/19   US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 172.234.222.225  #AS63949   172.234.192.0/19   US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 172.236.111.197  #AS63949   172.236.96.0/19    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
@@ -118,5 +119,7 @@
 198.74.58.45     #AS63949   198.74.56.0/21     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 198.74.58.111    #AS63949   198.74.56.0/21     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 198.199.122.226  #AS14061   198.199.120.0/22   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
+203.55.131.3     #AS32475   203.55.131.0/24    US   SINGLEHOP-LLC - Internap Holding LLC, US
 203.96.177.160   #AS395092  203.96.176.0/22    US   SHOCK-1 - Shock Hosting LLC, US
+208.68.39.153    #AS14061   208.68.36.0/22     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 216.180.246.33   #AS396982  216.180.246.0/24   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
