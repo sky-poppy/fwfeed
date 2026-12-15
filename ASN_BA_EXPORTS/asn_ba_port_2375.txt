@@ -1,3 +1,4 @@
+3.15.230.87      #AS16509   3.14.0.0/15        US   AMAZON-02 - Amazon.com, Inc., US
 3.131.24.55      #AS16509   3.131.0.0/16       US   AMAZON-02 - Amazon.com, Inc., US
 3.147.122.184    #AS16509   3.144.0.0/13       US   AMAZON-02 - Amazon.com, Inc., US
 4.150.188.1      #AS8075    4.144.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -13,7 +14,6 @@
 20.65.170.47     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.65.170.95     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.65.171.51     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.65.202.175    #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.80.86.126     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.80.109.57     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.83.45.16      #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -34,6 +34,7 @@
 34.197.70.90     #AS14618   34.192.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 34.228.104.231   #AS14618   34.224.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 35.169.206.177   #AS14618   35.168.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
+35.206.129.160   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.134.30    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.136.135   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.139.131   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
@@ -54,16 +55,17 @@
 35.210.190.56    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.201.136   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.202.151   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
-35.210.204.204   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.222.181   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.237.128   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.239.143   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.244.127   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.253.236   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
+37.221.79.10     #AS16276   37.221.79.0/24     TR   OVH - OVH SAS, FR
 39.107.104.228   #AS37963   39.106.0.0/15      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 39.144.100.224   #AS134810  39.144.100.0/23    CN   CMNET-JILIN-AS-AP - China Mobile Group JiLin communications corporation, CN
 40.74.211.249    #AS8075    40.74.0.0/15       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.80.204.79     #AS8075    40.80.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
+40.80.204.123    #AS8075    40.80.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.119.45.138    #AS8075    40.112.0.0/13      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.84.5      #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.117.15    #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -72,7 +74,6 @@
 44.215.219.236   #AS14618   44.192.0.0/11      US   AMAZON-AES - Amazon.com, Inc., US
 45.79.153.72     #AS63949   45.79.128.0/19     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 45.135.193.222   #AS51396   45.135.193.0/24    DE   PFCLOUD - Pfcloud UG (haftungsbeschrankt), DE
-45.153.34.221    #AS197170  45.153.34.0/24     DE   TECHTIES-AS - TechTies Inc., SC
 45.156.128.106   #AS211680  45.156.128.0/24    PT   AS-BITSIGHT - NSEC - Sistemas Informaticos, S.A., PT
 45.156.128.123   #AS211680  45.156.128.0/24    PT   AS-BITSIGHT - NSEC - Sistemas Informaticos, S.A., PT
 47.96.85.147     #AS37963   47.96.0.0/15       CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
@@ -102,7 +103,6 @@
 78.153.140.237   #AS202306  78.153.140.0/24    RU   HOSTGLOBALPLUS-AS - HOSTGLOBAL.PLUS LTD, GB
 80.82.77.33      #AS202425  80.82.77.0/24      NL   INT-NETWORK - IP Volume inc, SC
 81.68.179.56     #AS45090   81.68.128.0/18     CN   TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN
-86.54.31.40      #AS12989   86.54.31.0/24      CA   BlackHOST - Black HOST Ltd, CA
 89.248.165.203   #AS202425  89.248.165.0/24    NL   INT-NETWORK - IP Volume inc, SC
 91.230.168.169   #AS213412  91.230.168.0/24    FR   ONYPHE - ONYPHE SAS, FR
 91.231.89.51     #AS213412  91.231.89.0/24     FR   ONYPHE - ONYPHE SAS, FR
@@ -130,6 +130,7 @@
 135.119.20.36    #AS8075    135.119.0.0/16     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 140.238.15.142   #AS31898   140.238.0.0/20     US   ORACLE-BMC-31898 - Oracle Corporation, US
 143.42.173.60    #AS63949   143.42.160.0/20    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
+143.198.176.221  #AS14061   143.198.176.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 146.70.59.173    #AS9009    146.70.59.0/24     RO   M247 - M247 Europe SRL, RO
 147.182.182.233  #AS14061   147.182.176.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 148.153.189.62   #AS63199   148.153.189.0/24   US   CDSC-AS1 - CDS Global Cloud Co., Ltd, US
@@ -158,7 +159,6 @@
 185.226.197.12   #AS21859   185.226.197.0/24   PT   ZEN-ECN - Zenlayer Inc, US
 185.242.226.19   #AS202425  185.242.226.0/24   US   INT-NETWORK - IP Volume inc, SC
 192.81.135.53    #AS63949   192.81.128.0/21    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
-193.47.62.28     #AS216014  193.47.62.0/24     BG   BestDC-Limited - BestDC Limited, GB
 193.47.62.187    #AS216014  193.47.62.0/24     BG   BestDC-Limited - BestDC Limited, GB
 194.164.107.6    #AS50219   194.164.107.0/24   US   VT-255-50219 - Valence Technology Co., US
 199.165.159.27   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
@@ -171,6 +171,7 @@
 199.165.159.153  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.198  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.201  #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
+203.25.223.151   #AS139220  203.25.220.0/22    CN   CHINANET-Sichuan-Chuanxi-IDC - Sichuan Chuanxn IDC, CN
 203.55.131.3     #AS32475   203.55.131.0/24    US   SINGLEHOP-LLC - Internap Holding LLC, US
 209.38.22.124    #AS14061   209.38.16.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 209.50.50.202    #AS25697   209.50.48.0/21     US   UPCLOUDUSA - UpCloud USA Inc, US
