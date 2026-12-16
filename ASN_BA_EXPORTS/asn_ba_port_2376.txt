@@ -6,7 +6,6 @@
 13.86.117.18     #AS8075    13.64.0.0/11       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 13.219.1.233     #AS14618   13.216.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
 20.65.219.59     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.98.163.135    #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.124.80.76     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.127.203.77    #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.150.212.63    #AS8075    20.150.0.0/15      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -19,6 +18,7 @@
 35.206.134.30    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.136.135   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.155.116   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
+35.206.164.87    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.171.144   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.181.15    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.210.1.5       #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
@@ -41,11 +41,12 @@
 35.210.172.109   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.190.56    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.203.86    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
-35.210.203.197   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.240.68    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 39.144.100.224   #AS134810  39.144.100.0/23    CN   CMNET-JILIN-AS-AP - China Mobile Group JiLin communications corporation, CN
 40.80.203.186    #AS8075    40.80.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
+40.119.26.27     #AS8075    40.112.0.0/13      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.123.194   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
+45.144.212.194   #AS51396   45.144.212.0/24    UA   PFCLOUD - Pfcloud UG (haftungsbeschrankt), DE
 47.96.85.147     #AS37963   47.96.0.0/15       CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 47.98.181.214    #AS37963   47.98.0.0/15       CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 47.111.90.82     #AS37963   47.111.0.0/16      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
@@ -63,6 +64,7 @@
 80.82.77.139     #AS202425  80.82.77.0/24      NL   INT-NETWORK - IP Volume inc, SC
 81.68.179.56     #AS45090   81.68.128.0/18     CN   TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN
 89.248.165.203   #AS202425  89.248.165.0/24    NL   INT-NETWORK - IP Volume inc, SC
+91.230.168.161   #AS213412  91.230.168.0/24    FR   ONYPHE - ONYPHE SAS, FR
 91.231.89.64     #AS213412  91.231.89.0/24     FR   ONYPHE - ONYPHE SAS, FR
 93.123.109.126   #AS48090   93.123.109.0/24    BG   DMZHOST - TECHOFF SRV LIMITED, GB
 100.28.191.174   #AS14618   100.24.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
@@ -74,8 +76,11 @@
 106.75.176.235   #AS58466   106.75.176.0/20    CN   CT-Guangzhou-IDC - CHINANET Guangdong province network, CN
 106.75.179.150   #AS58466   106.75.176.0/20    CN   CT-Guangzhou-IDC - CHINANET Guangdong province network, CN
 112.6.212.233    #AS24444   112.6.212.0/24     CN   CMNET-V4shandong-AS-AP - Shandong Mobile Communication Company Limited, CN
+114.55.234.214   #AS37963   114.55.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 116.62.55.139    #AS37963   116.62.0.0/17      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
+116.62.106.19    #AS37963   116.62.0.0/17      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 116.62.207.97    #AS37963   116.62.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
+116.62.218.110   #AS37963   116.62.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 118.178.181.104  #AS37963   118.178.128.0/17   CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 120.27.230.88    #AS37963   120.27.192.0/18    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 120.55.83.220    #AS37963   120.55.0.0/17      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
@@ -84,7 +89,6 @@
 152.32.235.69    #AS135377  152.32.235.0/24    HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
 158.94.187.231   #AS42969   158.94.187.0/24    DE   ALPHASTRIKE - Alpha Strike Labs GmbH, DE
 162.216.149.214  #AS396982  162.216.149.0/24   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
-165.154.206.250  #AS142002  165.154.206.0/24   SG   SCLOUDPTELTD-AS - Scloud Pte Ltd, SG
 167.94.145.17    #AS398705  167.94.145.0/24    US   CENSYS-ARIN-02 - Censys, Inc., US
 167.94.145.18    #AS398705  167.94.145.0/24    US   CENSYS-ARIN-02 - Censys, Inc., US
 167.94.145.29    #AS398705  167.94.145.0/24    US   CENSYS-ARIN-02 - Censys, Inc., US
