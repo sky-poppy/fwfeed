@@ -1048,6 +1048,7 @@
 151.247.52.156   #AS9009     151.247.52.0/23      AE  M247 - M247 Europe SRL, RO                              BrowserAgent
 151.247.187.252  #AS9009     151.247.186.0/23     AE  M247 - M247 Europe SRL, RO                              BrowserAgent
 172.96.7.2       #AS9009     172.96.4.0/22        US  M247 - M247 Europe SRL, RO                              BrowserAgent
+78.180.57.126    #AS9121     78.180.0.0/17        TR  TTNet - Turk Telekomunikasyon Anonim Sirketi, TR        Unknown
 85.106.142.46    #AS9121     85.106.128.0/17      TR  TTNet - Turk Telekomunikasyon Anonim Sirketi, TR        BrowserAgent
 88.236.179.55    #AS9121     88.236.128.0/17      TR  TTNet - Turk Telekomunikasyon Anonim Sirketi, TR        Unknown
 5.251.141.25     #AS9198     5.251.136.0/21       KZ  KAZTELECOM-AS - JSC Kazakhtelecom, KZ                   BrowserAgent
@@ -1140,7 +1141,7 @@
 88.182.196.216   #AS12322    88.182.192.0/19      FR  PROXAD - Free SAS, FR                                   BrowserAgent
 88.186.13.51     #AS12322    88.186.0.0/19        FR  PROXAD - Free SAS, FR                                   Unknown
 148.63.21.247    #AS12353    148.63.0.0/16        PT  VODAFONE-PT - Vodafone Portugal - Communicacoes Pessoais S.A., PT BrowserAgent
-37.11.255.137    #AS12479    37.11.0.0/16         ES  UNI2-AS - Orange Espagne SA, ES                         Unknown
+37.11.255.137    #AS12479    37.11.255.0/24       ES  UNI2-AS - Orange Espagne SA, ES                         Unknown
 90.169.69.136    #AS12479    90.169.64.0/20       ES  UNI2-AS - Orange Espagne SA, ES                         Unknown
 90.170.169.26    #AS12479    90.170.169.0/24      ES  UNI2-AS - Orange Espagne SA, ES                         BrowserAgent
 92.177.201.213   #AS12479    92.177.192.0/19      FR  UNI2-AS - Orange Espagne SA, ES                         BrowserAgent
@@ -1404,7 +1405,7 @@
 104.22.56.194    #AS13335    104.22.56.0/24       US  CLOUDFLARENET - Cloudflare, Inc., US                    Unknown
 104.22.56.195    #AS13335    104.22.56.0/24       US  CLOUDFLARENET - Cloudflare, Inc., US                    Unknown
 104.22.100.200   #AS13335    104.22.100.0/24      US  CLOUDFLARENET - Cloudflare, Inc., US                    SiteAuditBot
-104.23.225.176   #AS13335    104.23.225.0/24      US  CLOUDFLARENET - Cloudflare, Inc., US                    Barkrowler
+104.23.225.176   #AS13335    104.23.225.0/24      US  CLOUDFLARENET - Cloudflare, Inc., US                    BrowserAgent
 104.28.161.224   #AS13335    104.28.161.0/24      US  CLOUDFLARENET - Cloudflare, Inc., US                    BrowserAgent
 104.28.225.122   #AS13335    104.28.225.0/24      US  CLOUDFLARENET - Cloudflare, Inc., US                    Unknown
 108.162.249.135  #AS13335    108.162.249.0/24     US  CLOUDFLARENET - Cloudflare, Inc., US                    Unknown
@@ -1457,7 +1458,7 @@
 178.128.51.160   #AS14061    178.128.48.0/20      US  DIGITALOCEAN-ASN - DigitalOcean, LLC, US                BrowserAgent
 178.128.114.115  #AS14061    178.128.112.0/20     US  DIGITALOCEAN-ASN - DigitalOcean, LLC, US                Unknown
 206.189.81.87    #AS14061    206.189.80.0/20      US  DIGITALOCEAN-ASN - DigitalOcean, LLC, US                BrowserAgent
-149.19.169.24    #AS14593    149.19.169.0/24      CL  SPACEX-STARLINK - Space Exploration Technologies Corporation, US Unknown
+149.19.169.24    #AS14593    149.19.168.0/23      CL  SPACEX-STARLINK - Space Exploration Technologies Corporation, US Unknown
 3.80.205.171     #AS14618    3.80.0.0/12          US  AMAZON-AES - Amazon.com, Inc., US                       BrowserAgent
 3.80.207.42      #AS14618    3.80.0.0/12          US  AMAZON-AES - Amazon.com, Inc., US                       BrowserAgent
 3.85.207.139     #AS14618    3.80.0.0/12          US  AMAZON-AES - Amazon.com, Inc., US                       Unknown
@@ -2196,6 +2197,7 @@
 44.251.136.102   #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        Unknown
 44.252.49.23     #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        Unknown
 44.252.50.176    #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        Unknown
+44.252.51.204    #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        wpbot
 44.252.55.22     #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        wpbot
 44.252.131.206   #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        wpbot
 44.255.13.81     #AS16509    44.224.0.0/11        US  AMAZON-02 - Amazon.com, Inc., US                        BrowserAgent
@@ -2614,6 +2616,7 @@
 216.73.217.10    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        ClaudeBot
 216.73.217.11    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        Unknown
 216.73.217.12    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        ClaudeBot
+216.73.217.16    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        Unknown
 216.73.217.33    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        ClaudeBot
 216.73.217.34    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        ClaudeBot
 216.73.217.39    #AS16509    216.73.216.0/22      US  AMAZON-02 - Amazon.com, Inc., US                        ClaudeBot
@@ -2749,7 +2752,7 @@
 50.47.115.20     #AS20055    50.46.0.0/15         US  AS-WHOLESAIL - Wholesail networks LLC, US               Unknown
 132.184.130.251  #AS21575    132.184.128.0/22     PE  AS21575 - ENTEL PERU S.A., PE                           Unknown
 190.162.1.65     #AS22047    190.162.0.0/21       CL  AS22047 - VTR BANDA ANCHA S.A., CL                      BrowserAgent
-190.162.49.100   #AS22047    190.162.48.0/21      CL  AS22047 - VTR BANDA ANCHA S.A., CL                      BrowserAgent
+190.162.49.100   #AS22047    190.162.0.0/16       CL  AS22047 - VTR BANDA ANCHA S.A., CL                      BrowserAgent
 65.110.40.43     #AS22295    65.110.40.0/24       US  ADVIN - Advin Services LLC, US                          OAI-SearchBot
 185.147.159.244  #AS22295    185.147.159.0/24     US  ADVIN - Advin Services LLC, US                          MJ12bot
 95.135.204.63    #AS22773    95.135.204.0/22      UA  ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US BrowserAgent
@@ -3448,7 +3451,6 @@
 216.74.82.64     #AS47007    216.74.82.0/24       US  AS4-COLOAM - Colocation America Corporation, US         BrowserAgent
 216.74.82.65     #AS47007    216.74.82.0/24       US  AS4-COLOAM - Colocation America Corporation, US         BrowserAgent
 62.16.70.118     #AS47253    62.16.70.0/24        PS  AS-BNETSET - BCI Telecommunication & Advanced Technology Company, PS Unknown
-78.180.57.126    #AS47331    78.180.56.0/21       TR  TTNET - TTNet A.S., TR                                  Unknown
 37.186.51.195    #AS48728    37.186.51.0/24       QA  vodafoneqatar - Vodafone Qatar P.Q.S.C, QA              Unknown
 176.28.195.196   #AS48832    176.28.195.0/24      JO  Zain-Jo - Jordanian mobile phone services Ltd, JO       BrowserAgent
 176.29.250.147   #AS48832    176.29.250.0/24      JO  Zain-Jo - Jordanian mobile phone services Ltd, JO       BrowserAgent
@@ -4228,4 +4230,4 @@
 45.45.237.161    #AS400529   45.45.237.0/24       US  INFRALY-LLC - Infraly, LLC, US                          Unknown
 154.58.229.28    #AS400810   154.58.229.0/24      US  BREEZETECH - BreezeHost, US                             PerplexityBot
 
-# Created on: 20261217025039
+# Created on: 20261218024916
