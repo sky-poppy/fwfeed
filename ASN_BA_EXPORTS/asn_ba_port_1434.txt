@@ -24,21 +24,21 @@
 20.115.99.125    #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.121.41.20     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.163.12.190    #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.163.35.244    #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.168.11.88     #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.169.85.64     #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.171.192.68    #AS8075    20.160.0.0/12      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.221.74.227    #AS8075    20.192.0.0/10      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 31.184.195.248   #AS34665   31.184.195.0/24    RU   PINDC-AS - Petersburg Internet Network ltd., RU
 34.193.119.44    #AS14618   34.192.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 34.230.221.101   #AS14618   34.224.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 37.10.113.214    #AS25369   37.10.113.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 39.34.140.242    #AS132165  39.34.140.0/24     PK   CONNECT-AS-AP - Connect Communications, PK
+40.76.100.53     #AS8075    40.76.0.0/14       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.119.46.93     #AS8075    40.112.0.0/13      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.116.90    #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 43.133.35.43     #AS132203  43.133.32.0/19     SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 43.156.42.43     #AS132203  43.156.0.0/18      SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 43.156.65.237    #AS132203  43.156.64.0/18     SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
+43.156.120.192   #AS132203  43.156.64.0/18     SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 43.156.243.47    #AS132203  43.156.192.0/18    SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 43.228.84.23     #AS56309   43.228.84.0/22     LA   SIAMDATA-TH - Siamdata Communication Co.,Ltd., TH
 45.140.203.170   #AS51167   45.140.202.0/23    DE   CONTABO - Contabo GmbH, DE
@@ -51,10 +51,10 @@
 52.21.227.35     #AS14618   52.20.0.0/14       US   AMAZON-AES - Amazon.com, Inc., US
 52.224.242.50    #AS8075    52.224.0.0/11      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 57.154.242.110   #AS8075    57.152.0.0/14      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-64.62.197.36     #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.178    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.212    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.216    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
+64.227.20.195    #AS14061   64.227.16.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 65.49.1.22       #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.29       #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.57       #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
@@ -73,7 +73,6 @@
 77.67.26.38      #AS25369   77.67.26.0/24      US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 77.67.26.75      #AS25369   77.67.26.0/24      US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 79.124.58.186    #AS50360   79.124.58.0/24     BG   TAMATIYA-AS - Tamatiya EOOD, BG
-80.82.77.33      #AS202425  80.82.77.0/24      NL   INT-NETWORK - IP Volume inc, SC
 81.19.216.78     #AS25369   81.19.216.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 84.42.46.199     #AS34267   84.42.32.0/19      RU   DEBRYANSK-AS-1 - PJSC Rostelecom, RU
 89.21.67.160     #AS25369   89.21.67.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -90,8 +89,8 @@
 101.36.119.179   #AS135377  101.36.119.0/24    HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
 102.216.212.122  #AS329009  102.216.212.0/24   GH   Spectrum Internet Service Ltd - Spectrum Internet Service Ltd, GH
 103.14.33.170    #AS135377  103.14.33.0/24     SG   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
-103.123.175.6    #AS150968  103.123.175.0/24   ID   JARTEL-AS-ID - PT Jaringanku Media Telekomunikasi, ID
 103.166.40.4     #AS139691  103.166.40.0/24    BD   CRAZY-AS-AP - Crazy Net, BD
+104.234.112.251  #AS401661  104.234.112.0/24   CA   EMBNEX-AS - EMBNEX, LLC, US
 104.248.75.0     #AS14061   104.248.64.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 104.248.116.42   #AS14061   104.248.112.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 104.248.117.177  #AS14061   104.248.112.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
@@ -133,6 +132,7 @@
 162.35.175.206   #AS19318   162.35.160.0/19    US   IS-AS-1 - Interserver, Inc, US
 165.154.22.27    #AS135377  165.154.22.0/24    HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
 165.154.70.178   #AS135377  165.154.70.0/24    HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
+165.227.198.74   #AS14061   165.227.192.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 165.227.238.235  #AS14061   165.227.224.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 170.64.216.218   #AS14061   170.64.192.0/19    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 172.174.233.194  #AS8075    172.160.0.0/11     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
