@@ -4,6 +4,7 @@
 3.131.24.55      #AS16509   3.131.0.0/16       US   AMAZON-02 - Amazon.com, Inc., US
 4.150.187.10     #AS8075    4.144.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 5.226.140.97     #AS25369   5.226.136.0/21     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
+5.252.83.65      #AS25369   5.252.83.0/24      AE   BANDWIDTH-AS - Hydra Communications Ltd, GB
 8.138.128.79     #AS37963   8.138.128.0/17     SG   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 8.138.212.199    #AS37963   8.138.128.0/17     SG   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 8.148.152.29     #AS37963   8.148.128.0/18     SG   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
@@ -19,6 +20,7 @@
 34.197.70.90     #AS14618   34.192.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 34.230.221.101   #AS14618   34.224.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 35.169.206.177   #AS14618   35.168.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
+35.203.210.170   #AS396982  35.203.210.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 40.80.202.9      #AS8075    40.80.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.80.203.174    #AS8075    40.80.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.82.148    #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -39,7 +41,6 @@
 47.111.90.82     #AS37963   47.111.0.0/16      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 47.111.101.192   #AS37963   47.111.0.0/16      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 52.20.198.190    #AS14618   52.20.0.0/14       US   AMAZON-AES - Amazon.com, Inc., US
-52.21.227.35     #AS14618   52.20.0.0/14       US   AMAZON-AES - Amazon.com, Inc., US
 58.212.237.236   #AS4134    58.208.0.0/12      CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 64.205.72.63     #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 64.205.72.199    #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -54,7 +55,7 @@
 69.5.169.77      #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 69.5.169.238     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 71.6.134.233     #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
-77.67.26.204     #AS25369   77.67.26.0/24      US   BANDWIDTH-AS - Hydra Communications Ltd, GB
+71.6.135.131     #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 77.91.71.10      #AS211486  77.91.71.0/24      GE   AAA-AS - Alferov Aleksey Aleksandrovich, RU
 77.91.71.11      #AS211486  77.91.71.0/24      GE   AAA-AS - Alferov Aleksey Aleksandrovich, RU
 77.216.128.20    #AS51167   77.216.128.0/17    SE   CONTABO - Contabo GmbH, DE
@@ -65,7 +66,6 @@
 81.19.216.80     #AS25369   81.19.216.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 81.19.216.124    #AS25369   81.19.216.0/24     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 81.19.219.203    #AS25369   81.19.208.0/20     GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
-82.67.205.95     #AS12322   82.64.0.0/14       FR   PROXAD - Free SAS, FR
 82.115.30.245    #AS41378   82.115.30.0/24     AU   KirinoNET - Kirino LLC, US
 86.38.187.208    #AS25369   86.38.187.0/24     LT   BANDWIDTH-AS - Hydra Communications Ltd, GB
 86.54.31.32      #AS12989   86.54.31.0/24      CA   BlackHOST - Black HOST Ltd, CA
@@ -74,6 +74,7 @@
 91.224.92.97     #AS209605  91.224.92.0/24     GB   hostbaltic - UAB Host Baltic, LT
 91.230.168.81    #AS213412  91.230.168.0/24    FR   ONYPHE - ONYPHE SAS, FR
 93.123.109.126   #AS48090   93.123.109.0/24    BG   DMZHOST - TECHOFF SRV LIMITED, GB
+98.89.204.118    #AS14618   98.88.0.0/13       US   AMAZON-AES - Amazon.com, Inc., US
 100.28.191.174   #AS14618   100.24.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
 100.49.117.77    #AS14618   100.48.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 100.50.17.159    #AS14618   100.48.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
@@ -108,6 +109,7 @@
 139.202.229.204  #AS4134    139.202.0.0/16     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 143.42.1.84      #AS63949   143.42.0.0/21      US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 143.42.173.101   #AS63949   143.42.160.0/20    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
+143.198.184.118  #AS14061   143.198.176.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 144.225.8.33     #AS7488    144.225.8.0/24     US   CNSERVER-AP-AS - CNServer LLC, US
 144.225.124.188  #AS7488    144.225.124.0/24   US   CNSERVER-AP-AS - CNServer LLC, US
 147.185.132.218  #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
@@ -123,6 +125,7 @@
 157.66.16.109    #AS136089  157.66.16.0/24     ID   IDNIC-MMNET-AS-ID - PT Mitra Mandiri Network, ID
 159.203.90.218   #AS14061   159.203.80.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 160.119.76.165   #AS49870   160.119.76.0/23    SC   AS49870-BV - Alsycon B.V., NL
+162.216.149.41   #AS396982  162.216.149.0/24   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 162.216.149.153  #AS396982  162.216.149.0/24   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 165.154.70.178   #AS135377  165.154.70.0/24    HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
 165.154.100.252  #AS135377  165.154.100.0/24   HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
