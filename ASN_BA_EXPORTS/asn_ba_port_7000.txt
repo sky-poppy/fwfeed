@@ -36,7 +36,6 @@
 43.156.120.192   #AS132203  43.156.64.0/18     SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 43.156.243.47    #AS132203  43.156.192.0/18    SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 45.56.83.110     #AS63949   45.56.80.0/20      US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
-45.56.85.254     #AS63949   45.56.80.0/20      US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 45.79.190.10     #AS63949   45.79.176.0/20     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 45.88.186.51     #AS210558  45.88.186.0/24     NL   services-1337-gmbh - 1337 Services GmbH, DE
 45.138.12.6      #AS218785  45.138.12.0/24     LT   TC-DATACENTER - TC DATACENTER LIMITED, HK
@@ -64,6 +63,7 @@
 64.62.197.9      #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.20     #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.43     #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
+64.62.197.104    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.126    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.138    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.153    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
@@ -71,10 +71,8 @@
 64.62.197.179    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.190    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.220    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
-64.62.197.222    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.233    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
 64.62.197.234    #AS6939    64.62.128.0/17     US   HURRICANE - Hurricane Electric LLC, US
-64.205.72.185    #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 64.205.72.235    #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 66.132.159.34    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.159.39    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
@@ -89,6 +87,7 @@
 66.132.186.249   #AS398324  66.132.186.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.224.19    #AS398324  66.132.224.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.175.211.7     #AS63949   66.175.208.0/21    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
+66.175.211.60    #AS63949   66.175.208.0/21    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 66.175.220.105   #AS63949   66.175.216.0/21    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 66.228.43.128    #AS63949   66.228.32.0/20     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 69.5.169.29      #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -96,6 +95,7 @@
 69.5.169.233     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 71.6.199.23      #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 71.6.232.23      #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
+71.6.232.24      #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 71.6.232.29      #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 74.249.131.24    #AS8075    74.248.0.0/15      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 77.67.26.162     #AS25369   77.67.26.0/24      US   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -124,7 +124,6 @@
 100.29.192.103   #AS14618   100.24.0.0/13      US   AMAZON-AES - Amazon.com, Inc., US
 100.49.117.77    #AS14618   100.48.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
 100.50.17.159    #AS14618   100.48.0.0/12      US   AMAZON-AES - Amazon.com, Inc., US
-101.37.169.246   #AS37963   101.37.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 104.248.46.168   #AS14061   104.248.32.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 104.248.56.48    #AS14061   104.248.48.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 106.75.173.167   #AS58466   106.75.160.0/20    CN   CT-Guangzhou-IDC - CHINANET Guangdong province network, CN
@@ -132,9 +131,7 @@
 108.62.103.211   #AS27411   108.62.100.0/22    US   LEASEWEB-USA-CHI - Leaseweb USA, Inc., US
 113.57.153.66    #AS4837    113.56.0.0/15      CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 114.55.234.214   #AS37963   114.55.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
-116.62.55.139    #AS37963   116.62.0.0/17      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 116.62.106.19    #AS37963   116.62.0.0/17      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
-116.62.207.97    #AS37963   116.62.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 116.62.218.110   #AS37963   116.62.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 118.178.181.104  #AS37963   118.178.128.0/17   CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 120.27.230.88    #AS37963   120.27.192.0/18    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
@@ -155,7 +152,6 @@
 156.225.1.98     #AS9465    156.225.1.0/24     SC   AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG
 157.66.47.64     #AS151917  157.66.46.0/23     VN   JUPITERMEDIA-VN - Jupiter Media Joint Stock Company, VN
 157.245.5.135    #AS14061   157.245.0.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
-159.223.187.255  #AS14061   159.223.160.0/19   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 161.35.57.35     #AS14061   161.35.48.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 161.35.121.10    #AS14061   161.35.112.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 165.227.86.120   #AS14061   165.227.80.0/20    US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
@@ -183,7 +179,6 @@
 212.73.148.9     #AS209334  212.73.148.0/24    NL   MODAT-01 - Modat B.V., NL
 212.73.148.19    #AS209334  212.73.148.0/24    NL   MODAT-01 - Modat B.V., NL
 212.73.148.27    #AS209334  212.73.148.0/24    NL   MODAT-01 - Modat B.V., NL
-212.73.148.30    #AS209334  212.73.148.0/24    NL   MODAT-01 - Modat B.V., NL
 212.73.148.48    #AS209334  212.73.148.0/24    NL   MODAT-01 - Modat B.V., NL
 213.166.84.53    #AS25369   213.166.84.0/22    GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 216.226.77.30    #AS50219   216.226.77.0/24    US   VT-255-50219 - Valence Technology Co., US
