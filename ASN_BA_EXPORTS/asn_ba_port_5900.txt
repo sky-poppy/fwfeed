@@ -10,7 +10,6 @@
 20.29.59.61      #AS8075    20.0.0.0/11        US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.40.232.119    #AS8075    20.40.0.0/13       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.40.233.138    #AS8075    20.40.0.0/13       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-20.51.237.42     #AS8075    20.48.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.55.25.219     #AS8075    20.48.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.65.145.4      #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 20.65.219.55     #AS8075    20.64.0.0/10       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -95,13 +94,13 @@
 63.41.124.235    #AS6167    63.41.0.0/16       US   CELLCO-PART - Verizon Business, US
 64.205.72.88     #AS25369   64.205.72.0/24     US   BANDWIDTH-AS - Hydra Communications Ltd, GB
 64.227.20.195    #AS14061   64.227.16.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
-64.227.41.39     #AS14061   64.227.32.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 65.49.1.33       #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.132      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.140      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.208      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.209      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.219      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
+65.49.1.226      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 65.49.1.227      #AS6939    65.49.0.0/17       US   HURRICANE - Hurricane Electric LLC, US
 66.132.159.37    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.159.40    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
@@ -119,6 +118,7 @@
 66.132.186.239   #AS398324  66.132.186.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.186.248   #AS398324  66.132.186.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.175.211.60    #AS63949   66.175.208.0/21    US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
+66.240.223.214   #AS10439   66.240.192.0/18    US   CARINET - CariNet, Inc., US
 67.207.92.25     #AS14061   67.207.80.0/20     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 69.5.169.20      #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 69.5.169.49      #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -144,7 +144,6 @@
 85.217.149.42    #AS209334  85.217.149.0/24    NL   MODAT-01 - Modat B.V., NL
 86.38.187.50     #AS25369   86.38.187.0/24     LT   BANDWIDTH-AS, GB
 86.38.187.53     #AS25369   86.38.187.0/24     LT   BANDWIDTH-AS - Hydra Communications Ltd, GB
-86.38.187.205    #AS25369   86.38.187.0/24     LT   BANDWIDTH-AS - Hydra Communications Ltd, GB
 86.54.31.32      #AS12989   86.54.31.0/24      CA   BlackHOST - Black HOST Ltd, CA
 89.21.67.161     #AS25369   89.21.67.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 89.21.67.180     #AS25369   89.21.67.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
@@ -168,6 +167,7 @@
 103.149.12.123   #AS135905  103.149.12.0/23    VN   VNPT-AS-VN - VIETNAM POSTS AND TELECOMMUNICATIONS GROUP, VN
 103.164.252.47   #AS141918  103.164.252.0/24   ID   IDNIC-DESKTOPIP-AS-ID - PT DesktopIP Teknologi Indonesia, ID
 103.179.243.42   #AS400619  103.179.243.0/24   HK   AROSS-AS - AROSSCLOUD INC., US
+103.217.193.107  #AS146817  103.217.192.0/22   CN   FXNET - Hubei Feixun Network Co., Ltd, CN
 104.152.52.118   #AS14987   104.152.52.0/24    US   RETHEMHOSTING - Rethem Hosting LLC, US
 106.75.157.76    #AS58466   106.75.144.0/20    CN   CT-Guangzhou-IDC - CHINANET Guangdong province network, CN
 107.170.16.13    #AS14061   107.170.0.0/17     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
@@ -206,7 +206,6 @@
 148.59.129.14    #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
 148.59.129.55    #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
 148.59.129.60    #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
-148.59.129.85    #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
 148.59.129.108   #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
 148.59.129.112   #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
 148.59.129.121   #AS212238  148.59.129.0/24    CA   CDNEXT - Datacamp Limited, GB
@@ -215,6 +214,7 @@
 150.109.23.183   #AS132203  150.109.20.0/22    SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
 151.218.4.34     #AS13020   151.218.0.0/16     DE   CCCV-AS - Chaos Computer Club Veranstaltungsgesellschaft mbH, DE
 151.218.5.135    #AS13020   151.218.0.0/16     DE   CCCV-AS - Chaos Computer Club Veranstaltungsgesellschaft mbH, DE
+151.218.7.145    #AS13020   151.218.0.0/16     DE   CCCV-AS - Chaos Computer Club Veranstaltungsgesellschaft mbH, DE
 151.243.11.27    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.30    #AS209630  151.243.11.0/24    AE   KREDIT-AS, UA
 151.243.11.31    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
@@ -280,6 +280,7 @@
 197.44.53.74     #AS8452    197.44.0.0/16      EG   TE-AS - IDDQD-AS, EG
 198.74.58.111    #AS63949   198.74.56.0/21     US   AKAMAI-LINODE-AP - Akamai Connected Cloud, SG
 198.235.24.19    #AS396982  198.235.24.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
+198.235.24.73    #AS396982  198.235.24.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 198.235.24.200   #AS396982  198.235.24.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 199.165.159.32   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
 199.165.159.37   #AS22168   199.165.159.0/24   US   SHADOWSERVER-FOUNDATION - The Shadowserver Foundation, Inc., US
@@ -314,7 +315,5 @@
 213.209.159.25   #AS208137  213.209.159.0/24   DE   FPS12 - Feo Prest SRL, RO
 216.25.90.35     #AS396982  216.25.90.0/23     US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 216.232.48.165   #AS852     216.232.0.0/16     CA   ASN852 - TELUS Communications Inc., CA
-217.21.193.74    #AS43366   217.21.192.0/20    NL   OSSO - OSSO B.V., NL
-217.146.80.113   #AS25369   217.146.80.0/20    GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 220.132.197.77   #AS3462    220.132.0.0/16     TW   HINET - Data Communication Business Group, TW
 222.186.13.130   #AS4134    222.184.0.0/13     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
