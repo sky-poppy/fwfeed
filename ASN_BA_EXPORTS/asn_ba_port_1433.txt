@@ -1,4 +1,3 @@
-1.12.46.247      #AS45090   1.12.0.0/18        CN   TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN
 1.85.242.191     #AS4134    1.80.0.0/13        CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 1.240.97.36      #AS9318    1.240.0.0/13       KR   SKB-AS-KR - SK Broadband Co Ltd, KR
 2.50.38.5        #AS5384    2.50.0.0/18        AE   EMIRATES-INTERNET - EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC, AE
@@ -13,6 +12,7 @@
 8.138.128.79     #AS37963   8.138.128.0/17     SG   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 8.138.212.199    #AS37963   8.138.128.0/17     SG   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 8.148.152.29     #AS37963   8.148.128.0/18     SG   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
+8.222.128.242    #AS45102   8.222.128.0/18     SG   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
 13.86.107.206    #AS8075    13.64.0.0/11       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 13.89.123.1      #AS8075    13.64.0.0/11       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 13.89.123.186    #AS8075    13.64.0.0/11       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
@@ -49,7 +49,6 @@
 23.167.24.137    #AS53732   23.167.24.0/24     CA   INNSYS - InnSys Incorporated, CA
 24.23.106.186    #AS7922    24.16.0.0/13       US   COMCAST-7922 - Comcast Cable Communications, LLC, US
 24.37.254.66     #AS5769    24.37.192.0/18     CA   VIDEOTRON - Videotron Ltee, CA
-24.73.9.180      #AS33363   24.73.0.0/17       US   BHN-33363 - Charter Communications LLC, US
 24.97.226.50     #AS11351   24.97.0.0/16       US   TWC-11351-NORTHEAST - Charter Communications LLC, US
 24.130.36.38     #AS7922    24.130.0.0/15      US   COMCAST-7922 - Comcast Cable Communications, LLC, US
 24.139.32.206    #AS11976   24.139.32.0/24     US   FIDN - Fidelity Communication International Inc., US
@@ -75,8 +74,6 @@
 35.206.169.137   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.172.81    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.173.188   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
-35.206.183.110   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
-35.206.184.152   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.185.162   #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.206.189.45    #AS15169   35.206.128.0/18    US   GOOGLE - Google LLC, US
 35.210.7.114     #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
@@ -93,12 +90,14 @@
 35.210.76.225    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.89.162    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.103.242   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
+35.210.107.114   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.122.25    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
-35.210.122.62    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.135.215   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
+35.210.139.247   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.144.24    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.145.40    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.162.204   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
+35.210.164.173   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.178.252   #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.184.14    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
 35.210.190.56    #AS15169   35.210.0.0/16      US   GOOGLE - Google LLC, US
@@ -121,7 +120,6 @@
 36.153.55.3      #AS56046   36.153.55.0/24     CN   CMNET-Jiangsu-AP - China Mobile communications corporation, CN
 37.98.196.121    #AS57794   37.98.196.0/22     AT   HCN-01 - ELLINIKA DIKTIA KALODION MEPE, GR
 37.100.158.189   #AS1267    37.100.0.0/16      IT   ASN-WINDTRE - WIND TRE S.P.A., IT
-37.228.64.54     #AS35104   37.228.64.0/24     KZ   KTC-AS - Jusan Mobile JSC, KZ
 38.20.139.187    #AS174     38.20.139.0/24     US   COGENT-174 - Cogent Communications, LLC, US
 38.25.58.209     #AS265691  38.25.58.0/24      US   AS265691 - WI-NET TELECOM S.A.C., PE
 38.242.196.120   #AS51167   38.242.192.0/19    US   CONTABO - Contabo GmbH, DE
@@ -131,17 +129,14 @@
 40.67.177.168    #AS8075    40.67.0.0/16       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.80.204.65     #AS8075    40.80.0.0/12       US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 40.124.179.252   #AS8075    40.124.0.0/16      US   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
-40.136.168.227   #AS7029    40.136.168.0/22    US   WINDSTREAM - Windstream Communications LLC, US
 40.160.34.84     #AS16276   40.160.0.0/17      US   OVH - OVH SAS, FR
 41.25.40.194     #AS36994   41.25.0.0/16       ZA   Vodacom - Vodacom, ZA
 41.32.22.2       #AS8452    41.32.0.0/16       EG   TE-AS - IDDQD-AS, EG
 41.32.28.187     #AS8452    41.32.0.0/16       EG   TE-AS - IDDQD-AS, EG
 41.32.37.198     #AS8452    41.32.0.0/16       EG   TE-AS - IDDQD-AS, EG
-41.33.15.36      #AS8452    41.33.0.0/17       EG   TE-AS - IDDQD-AS, EG
 41.38.70.49      #AS8452    41.38.0.0/16       EG   TE-AS - IDDQD-AS, EG
 41.63.0.88       #AS37532   41.63.0.0/19       ZM   Zambia Research and Education Network (ZAMREN) - Zambia Research and Education Network (ZAMREN), ZM
 41.64.172.51     #AS36992   41.64.172.0/22     EG   ETISALAT MISR - ETISALAT MISR, EG
-41.141.21.22     #AS36903   41.141.16.0/21     MA   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA
 41.142.131.229   #AS36903   41.142.128.0/21    MA   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA
 41.142.250.82    #AS6713    41.140.0.0/14      MA   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA
 41.143.244.47    #AS36903   41.143.240.0/21    MA   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA
@@ -170,7 +165,6 @@
 47.180.183.107   #AS5650    47.180.0.0/15      US   FRONTIER-FRTR - Verizon Business, US
 47.250.80.158    #AS45102   47.250.64.0/18     US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
 47.250.81.7      #AS45102   47.250.64.0/18     US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
-47.254.192.213   #AS45102   47.254.192.0/19    US   ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
 48.214.147.59    #AS8075    48.208.0.0/13      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 48.217.64.95     #AS8075    48.216.0.0/14      GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 49.76.35.43      #AS4134    49.64.0.0/11       CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
@@ -199,7 +193,6 @@
 60.6.96.95       #AS4837    60.0.0.0/13        CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 60.17.68.156     #AS4837    60.16.0.0/13       CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 60.163.61.109    #AS4134    60.162.0.0/15      CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
-60.177.121.90    #AS4134    60.176.0.0/12      CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 60.217.68.226    #AS4837    60.216.0.0/15      CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 60.218.242.87    #AS4837    60.218.0.0/15      CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 61.49.60.130     #AS4808    61.49.48.0/20      CN   CHINA169-BJ - China Unicom Beijing Province Network, CN
@@ -213,6 +206,7 @@
 61.216.32.205    #AS3462    61.216.0.0/16      TW   HINET - Data Communication Business Group, TW
 61.240.150.106   #AS4837    61.240.128.0/19    CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 61.251.70.20     #AS4766    61.251.70.0/24     KR   KIXS-AS-KR-KR - Korea Telecom, KR
+62.28.139.106    #AS15525   62.28.0.0/16       PT   MEO-EMPRESAS - MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A., PT
 62.76.64.90      #AS51054   62.76.64.0/24      RU   TRANSCOM - OOO _TransKom_, RU
 64.13.127.68     #AS17133   64.13.120.0/21     US   T-FIBER - T-Mobile USA, Inc., US
 64.44.115.192    #AS20278   64.44.115.0/24     US   NEXEON - Nexeon Technologies, Inc., US
@@ -223,6 +217,7 @@
 65.73.156.18     #AS5650    65.73.0.0/16       US   FRONTIER-FRTR - Verizon Business, US
 66.131.95.35     #AS5769    66.131.64.0/18     CA   VIDEOTRON - Videotron Ltee, CA
 66.132.159.33    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
+66.132.159.37    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.159.38    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.159.47    #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
 66.132.159.176   #AS398324  66.132.159.0/24    US   CENSYS-ARIN-01 - Censys, Inc., US
@@ -248,10 +243,10 @@
 69.5.169.46      #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 69.5.169.158     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 69.5.169.166     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
+69.5.169.204     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 69.5.169.223     #AS25369   69.5.169.0/24      GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 69.169.106.94    #AS26666   69.169.104.0/22    US   INTERSERVER-LAX - Interserver, Inc, US
 70.182.26.74     #AS22773   70.160.0.0/11      US   ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US
-71.6.134.236     #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 71.6.135.131     #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 71.6.154.144     #AS10439   71.6.128.0/17      US   CARINET - CariNet, Inc., US
 71.8.203.97      #AS20115   71.8.192.0/20      US   CHARTER-20115 - Charter Communications LLC, US
@@ -300,7 +295,6 @@
 83.53.101.245    #AS3352    83.53.0.0/16       ES   Telefonica_de_EspaNa - TELEFONICA DE ESPANA S.A.U., ES
 83.110.159.219   #AS5384    83.110.128.0/18    AE   EMIRATES-INTERNET - EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC, AE
 83.239.158.174   #AS33934   83.239.158.0/24    RU   VolgogradEC-AS - PJSC Rostelecom, RU
-84.51.36.116     #AS34984   84.51.36.0/24      TR   TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR
 84.254.25.14     #AS25472   84.254.0.0/18      GR   WIND-AS - Nova Telecommunications & Media Single Member S.A, GR
 85.54.24.77      #AS12479   85.54.24.0/21      ES   UNI2-AS - Orange Espagne SA, ES
 85.104.126.197   #AS9121    85.104.0.0/17      TR   TTNet - Turk Telekomunikasyon Anonim Sirketi, TR
@@ -314,6 +308,7 @@
 85.217.140.46    #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.140.49    #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.140.54    #AS209334  85.217.140.0/24    NL   MODAT-01 - Modat B.V., NL
+85.217.149.30    #AS209334  85.217.149.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.149.58    #AS209334  85.217.149.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.149.60    #AS209334  85.217.149.0/24    NL   MODAT-01 - Modat B.V., NL
 85.217.149.70    #AS209334  85.217.149.0/24    NL   MODAT-01 - Modat B.V., NL
@@ -332,7 +327,6 @@
 93.123.109.124   #AS48090   93.123.109.0/24    BG   DMZHOST - TECHOFF SRV LIMITED, GB
 94.49.215.165    #AS25019   94.49.208.0/20     SA   SAUDINETSTC-AS - Saudi Telecom Company JSC, SA
 94.102.49.193    #AS202425  94.102.49.0/24     NL   INT-NETWORK - IP Volume inc, SC
-95.59.137.141    #AS9198    95.59.0.0/16       KZ   KAZTELECOM-AS - JSC Kazakhtelecom, KZ
 95.67.13.36      #AS34867   95.67.0.0/17       UA   COSMONOVA-AS - Cosmonova LLC, UA
 95.70.197.153    #AS12735   95.70.197.0/24     TR   ASTurkNet - TurkNet Iletisim Hizmetleri A.S., TR
 95.110.144.221   #AS31034   95.110.144.0/20    IT   ARUBA-ASN - Aruba S.p.A., IT
@@ -384,7 +378,7 @@
 105.154.195.132  #AS36903   105.154.192.0/21   MA   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA
 105.155.27.34    #AS36903   105.155.24.0/21    MA   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA
 106.5.60.19      #AS4134    106.4.0.0/15       CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
-106.13.236.87    #AS38365   106.13.232.0/21    CN   Baidu - Beijing Baidu Netcom Science and Technology Co., Ltd., CN
+106.116.165.143  #AS4134    106.116.0.0/16     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 107.170.33.120   #AS14061   107.170.0.0/17     US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 107.178.108.116  #AS53755   107.178.64.0/18    US   IOFLOOD - Input Output Flood LLC, US
 107.204.174.155  #AS7018    107.192.0.0/12     US   ATT-INTERNET4 - AT&T Enterprises, LLC, US
@@ -425,7 +419,6 @@
 115.186.130.94   #AS23674   115.186.130.0/24   PK   NAYATEL-PK - Nayatel (Pvt) Ltd, PK
 115.203.26.31    #AS4134    115.192.0.0/11     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 115.212.21.236   #AS4134    115.192.0.0/11     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
-115.239.203.202  #AS4134    115.224.0.0/12     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 115.247.98.142   #AS55836   115.247.96.0/22    IN   RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN
 116.62.106.19    #AS37963   116.62.0.0/17      CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 116.62.218.110   #AS37963   116.62.128.0/17    CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
@@ -440,6 +433,7 @@
 117.68.85.127    #AS140527  117.68.80.0/20     CN   CHINANET-ANHUI-WUHU-IDC - China Telecom, CN
 117.72.30.130    #AS141679  117.72.24.0/21     CN   CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN
 117.72.66.216    #AS141679  117.72.66.0/24     CN   CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch, CN
+117.74.130.34    #AS4812    117.74.128.0/21    CN   CHINANET-SH-AP - China Telecom (Group), CN
 117.82.116.230   #AS140292  117.82.112.0/21    CN   CHINATELECOM-JIANGSU-SUZHOU-5G-NETWORK - CHINATELECOM Jiangsu province Suzhou 5G network, CN
 117.158.156.76   #AS24445   117.158.156.0/24   CN   CMNET-V4henan-AS-AP - Henan Mobile Communications Co.,Ltd, CN
 117.187.105.180  #AS9808    117.187.105.0/24   CN   CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN
@@ -462,7 +456,6 @@
 121.197.14.82    #AS37963   121.197.0.0/16     CN   ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN
 121.238.54.137   #AS4134    121.224.0.0/12     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 122.52.143.250   #AS9299    122.52.128.0/19    PH   IPG-AS-AP - Philippine Long Distance Telephone Company, PH
-122.137.136.16   #AS4837    122.136.0.0/13     CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 122.159.51.213   #AS4837    122.156.0.0/14     CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 122.160.153.81   #AS24560   122.160.153.0/24   IN   AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN
 122.176.106.139  #AS24560   122.176.106.0/24   IN   AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN
@@ -479,7 +472,6 @@
 124.43.10.98     #AS9329    124.43.8.0/22      LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 124.43.21.122    #AS9329    124.43.0.0/19      LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 124.43.65.60     #AS9329    124.43.64.0/22     LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
-124.43.76.59     #AS9329    124.43.64.0/19     LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 124.43.78.191    #AS9329    124.43.64.0/19     LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 124.43.179.253   #AS9329    124.43.128.0/17    LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 124.128.220.82   #AS4837    124.128.0.0/13     CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
@@ -488,7 +480,6 @@
 124.229.240.254  #AS4134    124.228.0.0/14     CN   CHINANET-BACKBONE No.31,Jin-rong Street, CN
 125.72.100.110   #AS140061  125.72.0.0/17      CN   CHINANET-Qinghai-AS-AP - Qinghai Telecom, CN
 125.113.222.126  #AS4134    125.112.0.0/12     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
-125.143.64.59    #AS4766    125.136.0.0/13     KR   KIXS-AS-KR-KR - Korea Telecom, KR
 128.65.179.87    #AS43754   128.65.176.0/21    IR   ASIATECH - Asiatech Data Transmission company, IR
 129.222.131.245  #AS14593   129.222.130.0/23   US   SPACEX-STARLINK - Space Exploration Technologies Corporation, US
 129.226.82.144   #AS132203  129.226.82.0/23    SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
@@ -508,21 +499,18 @@
 142.247.239.107  #AS25019   142.247.224.0/20   SA   SAUDINETSTC-AS - Saudi Telecom Company JSC, SA
 143.202.210.166  #AS264631  143.202.210.0/23   PY   #AS264631 - RED PARAGUAYA DE TELECOMUNICACIONES SA, PY
 144.48.240.112   #AS24544   144.48.240.0/22    HK   LAWSCLOUDINFRASTRUCTURELIMITED-AS-HK - Law_s Cloud Infrastructure Limited, HK
-144.52.187.134   #AS4134    144.52.0.0/16      CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 145.90.8.11      #AS1103    145.90.0.0/16      NL   SURFNET-NL - SURF B.V., NL
-147.50.69.27     #AS135381  147.50.69.0/24     TH   SIS-AS-AP - SiS Distribution (Thailand) Public Company Limited descr: (@Genesis Data Center), TH
 147.93.0.40      #AS40021   147.93.0.0/21      DE   CONTABO-40021 - Contabo Inc., US
 147.135.4.212    #AS16276   147.135.0.0/17     US   OVH - OVH SAS, FR
+147.185.132.43   #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 147.185.132.96   #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 147.185.132.100  #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
-147.185.132.135  #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 147.185.132.201  #AS396982  147.185.132.0/22   US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 147.224.163.61   #AS31898   147.224.128.0/18   US   ORACLE-BMC-31898 - Oracle Corporation, US
 148.153.56.170   #AS63199   148.153.56.0/24    US   CDSC-AS1 - CDS Global Cloud Co., Ltd, US
 149.28.176.205   #AS20473   149.28.160.0/19    US   AS-VULTR - The Constant Company, LLC, US
 149.78.140.133   #AS20207   149.78.140.0/23    US   AS20207 - Gigared S.A., AR
 150.109.23.183   #AS132203  150.109.20.0/22    SG   TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN
-150.158.103.7    #AS45090   150.158.64.0/18    CN   TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN
 151.69.137.65    #AS1267    151.69.0.0/16      IT   ASN-WINDTRE - WIND TRE S.P.A., IT
 151.227.177.246  #AS5607    151.224.0.0/13     GB   BSKYB-BROADBAND-AS - Sky UK Limited, GB
 151.234.202.83   #AS58224   151.234.202.0/23   IR   TCI - Iran Telecommunication Company PJS, IR
@@ -534,6 +522,7 @@
 151.243.11.38    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.42    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.43    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
+151.243.11.46    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.47    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.49    #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.105   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
@@ -543,7 +532,6 @@
 151.243.11.134   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.139   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.141   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
-151.243.11.149   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.150   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.170   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
 151.243.11.172   #AS209630  151.243.11.0/24    AE   KREDIT-AS - LLC VASH KREDIT BANK, UA
@@ -571,16 +559,15 @@
 162.215.135.80   #AS46606   162.214.0.0/15     US   UNIFIEDLAYER-AS-1 - Unified Layer, US
 162.241.154.164  #AS31898   162.241.152.0/21   US   ORACLE-BMC-31898 - Oracle Corporation, US
 162.243.219.84   #AS14061   162.243.192.0/18   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
-163.245.216.118  #AS19318   163.245.192.0/19   US   IS-AS-1 - Interserver, Inc, US
 164.52.196.9     #AS132420  164.52.192.0/21    IN   E2E-NETWORKS-IN - 282, Sector 19, IN
 165.154.104.88   #AS135377  165.154.104.0/24   HK   UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED, HK
 165.227.198.74   #AS14061   165.227.192.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
 167.94.145.20    #AS398705  167.94.145.0/24    US   CENSYS-ARIN-02 - Censys, Inc., US
 167.94.145.28    #AS398705  167.94.145.0/24    US   CENSYS-ARIN-02 - Censys, Inc., US
 168.144.169.241  #AS14061   168.144.160.0/20   US   DIGITALOCEAN-ASN - DigitalOcean, LLC, US
-171.213.133.116  #AS4134    171.208.0.0/12     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 171.231.177.11   #AS7552    171.231.176.0/21   VN   VIETEL-AS-AP - Viettel Group, VN
 172.169.234.94   #AS8075    172.160.0.0/11     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
+172.180.64.133   #AS8075    172.160.0.0/11     GB   MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
 172.219.29.46    #AS852     172.219.0.0/16     CA   ASN852 - TELUS Communications Inc., CA
 173.63.237.74    #AS701     173.63.0.0/16      US   UUNET - Verizon Business, US
 173.212.235.212  #AS51167   173.212.224.0/20   DE   CONTABO - Contabo GmbH, DE
@@ -604,7 +591,6 @@
 177.244.61.218   #AS13999   177.244.61.0/24    MX   AS13999 - Mega Cable, S.A. de C.V., MX
 178.86.178.167   #AS25019   178.86.176.0/20    SA   SAUDINETSTC-AS - Saudi Telecom Company JSC, SA
 178.219.86.185   #AS51069   178.219.80.0/20    UA   ASDNEPRONET - Volodymyr Shtark, UA
-179.32.58.255    #AS3816    179.32.56.0/22     CO   AS3816 - COLOMBIA TELECOMUNICACIONES S.A. ESP BIC, CO
 179.64.115.84    #AS14593   179.64.114.0/23    US   SPACEX-STARLINK - Space Exploration Technologies Corporation, US
 180.158.79.246   #AS4812    180.152.0.0/13     CN   CHINANET-SH-AP - China Telecom (Group), CN
 180.165.46.131   #AS4812    180.160.0.0/13     CN   CHINANET-SH-AP - China Telecom (Group), CN
@@ -617,7 +603,6 @@
 182.78.234.106   #AS9498    182.78.128.0/17    IN   BBIL-AP - BHARTI Airtel Ltd., IN
 182.112.112.214  #AS4837    182.112.0.0/12     CN   CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN
 182.180.55.202   #AS17557   182.180.48.0/20    PK   PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK
-182.180.59.109   #AS17557   182.180.48.0/20    PK   PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK
 182.189.161.254  #AS17557   182.189.128.0/18   PK   PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK
 182.253.79.178   #AS17451   182.253.79.0/24    ID   BIZNET-AS-AP - BIZNET NETWORKS, ID
 183.16.220.172   #AS4134    183.0.0.0/10       CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
@@ -640,7 +625,6 @@
 185.216.144.136  #AS25369   185.216.144.0/22   GB   BANDWIDTH-AS - Hydra Communications Ltd, GB
 185.217.188.134  #AS60757   185.217.188.0/24   KZ   OPTINET-AS - Optinet LLP, KZ
 185.227.152.4    #AS24544   185.227.152.0/22   KR   LAWSCLOUDINFRASTRUCTURELIMITED-AS-HK - Law_s Cloud Infrastructure Limited, HK
-185.227.153.135  #AS24544   185.227.152.0/22   KR   LAWSCLOUDINFRASTRUCTURELIMITED-AS-HK - Law_s Cloud Infrastructure Limited, HK
 185.242.226.92   #AS202425  185.242.226.0/24   US   INT-NETWORK - IP Volume inc, SC
 186.182.175.101  #AS11664   186.182.175.0/24   AR   AS11664 - Techtel LMDS Comunicaciones Interactivas S.A., AR
 187.32.3.137     #AS16735   187.32.0.0/16      BR   AS16735 - ALGAR TELECOM S/A, BR
@@ -666,11 +650,9 @@
 190.114.252.110  #AS52368   190.114.252.0/24   CL   AS52368 - ZAM LTDA., CL
 190.117.78.191   #AS12252   190.117.64.0/19    PE   AS12252 - America Movil Peru S.A.C., PE
 191.17.46.148    #AS27699   191.17.0.0/16      BR   AS27699 - TELEFONICA BRASIL S.A, BR
-192.169.178.31   #AS398101  192.169.176.0/22   US   GO-DADDY-COM-LLC - GoDaddy.com, LLC, US
 192.177.26.166   #AS395839  192.177.26.0/24    US   HOSTKEY-USA - HOSTKEY, US
 192.249.53.215   #AS55025   192.249.53.0/24    US   BLUEZONE-ISP - BLUEZONE INTERNET INC, US
 193.47.62.28     #AS216014  193.47.62.0/24     BG   BestDC-Limited - BestDC Limited, GB
-193.163.125.16   #AS211298  193.163.125.0/24   GB   DRIFTNET - Driftnet Ltd, GB
 193.163.125.36   #AS211298  193.163.125.0/24   GB   DRIFTNET - Driftnet Ltd, GB
 193.163.125.64   #AS211298  193.163.125.0/24   GB   DRIFTNET - Driftnet Ltd, GB
 193.163.125.80   #AS211298  193.163.125.0/24   GB   DRIFTNET - Driftnet Ltd, GB
@@ -686,7 +668,6 @@
 195.184.76.130   #AS213412  195.184.76.0/24    FR   ONYPHE - ONYPHE SAS, FR
 195.184.76.131   #AS213412  195.184.76.0/24    FR   ONYPHE - ONYPHE SAS, FR
 195.184.76.132   #AS213412  195.184.76.0/24    FR   ONYPHE - ONYPHE SAS, FR
-195.184.76.135   #AS213412  195.184.76.0/24    FR   ONYPHE - ONYPHE SAS, FR
 195.218.157.226  #AS3216    195.218.144.0/20   RU   SOVAM-AS - PJSC _Vimpelcom_, RU
 195.230.103.242  #AS211607  195.230.103.0/24   US   RECORDEDFUTURE - Securitytrails, LLC, US
 195.250.20.5     #AS199404  195.250.20.0/24    GB   WHG-IN - WHG Hosting Services Ltd, GB
@@ -724,6 +705,7 @@
 201.132.11.46    #AS262916  201.132.11.0/24    MX   #AS262916 - Mega Cable, S.A. de C.V., MX
 201.132.24.18    #AS13999   201.132.24.0/24    MX   AS13999 - Mega Cable, S.A. de C.V., MX
 201.137.75.17    #AS8151    201.137.72.0/21    MX   AS8151 - UNINET, MX
+201.147.171.170  #AS8151    201.147.128.0/18   MX   AS8151 - UNINET, MX
 201.161.46.130   #AS32098   201.161.46.0/24    MX   TRANSTELCO-INC - Transtelco Inc, US
 201.207.52.4     #AS11830   201.204.0.0/14     CR   AS11830 - Instituto Costarricense de Electricidad y Telecom., CR
 201.244.23.22    #AS19429   201.244.16.0/20    CO   AS19429 - ETB - Colombia, CO
@@ -735,7 +717,6 @@
 205.210.31.71    #AS396982  205.210.31.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 205.210.31.80    #AS396982  205.210.31.0/24    US   GOOGLE-CLOUD-PLATFORM - Google LLC, US
 207.107.98.213   #AS812     207.107.96.0/20    CA   ROGERS-COMMUNICATIONS - Rogers Communications Canada Inc., CA
-210.211.125.61   #AS38731   210.211.124.0/22   VN   VTDC-AS-VN - Vietel - CHT Compamy Ltd, VN
 211.22.25.205    #AS3462    211.22.0.0/16      TW   HINET - Data Communication Business Group, TW
 211.23.246.94    #AS3462    211.23.0.0/16      TW   HINET - Data Communication Business Group, TW
 211.149.171.11   #AS38283   211.149.160.0/19   CN   CHINANET-SCIDC-AS-AP - CHINANET SiChuan Telecom Internet Data Center, CN
@@ -769,7 +750,6 @@
 220.90.40.91     #AS4766    220.88.0.0/14      KR   KIXS-AS-KR-KR - Korea Telecom, KR
 220.175.96.64    #AS4134    220.175.0.0/16     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 220.247.237.74   #AS9329    220.247.192.0/18   LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
-220.247.238.203  #AS9329    220.247.192.0/18   LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 220.247.240.222  #AS9329    220.247.192.0/18   LK   SLTINT-AS-AP - Sri Lanka Telecom Internet, LK
 221.132.29.17    #AS45899   221.132.29.0/24    VN   VNPT-AS-VN - VNPT Corp, VN
 221.156.177.136  #AS4766    221.152.0.0/13     KR   KIXS-AS-KR-KR - Korea Telecom, KR
@@ -786,5 +766,4 @@
 223.81.193.80    #AS24444   223.81.192.0/23    CN   CMNET-V4shandong-AS-AP - Shandong Mobile Communication Company Limited, CN
 223.83.132.8     #AS56045   223.83.132.0/24    CN   CMNET-Jiangxi-AP - China Mobile communications corporation, CN
 223.185.62.249   #AS24560   223.185.62.0/23    IN   AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN
-223.243.171.51   #AS4134    223.240.0.0/13     CN   CHINANET-BACKBONE - No.31,Jin-rong Street, CN
 223.255.145.104  #AS9381    223.255.144.0/22   HK   HKBNES-AS-AP - HKBN Enterprise Solutions HK Limited, HK
